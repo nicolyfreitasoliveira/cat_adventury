@@ -1,0 +1,534 @@
+{
+  "segments": [
+    {
+      "name": "Left Wall Padding 0",
+      "path": "Assets/Art/HomewardSeamless/Segment000.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 1",
+      "path": "Assets/Art/HomewardSeamless/Segment001.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 2",
+      "path": "Assets/Art/HomewardSeamless/Segment002.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 3",
+      "path": "Assets/Art/HomewardSeamless/Segment003.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 4",
+      "path": "Assets/Art/HomewardSeamless/Segment004.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 5",
+      "path": "Assets/Art/HomewardSeamless/Segment005.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 6",
+      "path": "Assets/Art/HomewardSeamless/Segment006.png",
+      "width": 56
+    },
+    {
+      "name": "Left Wall Padding 7",
+      "path": "Assets/Art/HomewardSeamless/Segment007.png",
+      "width": 56
+    },
+    {
+      "name": "Starting Alley",
+      "path": "Assets/Art/HomewardSeamless/Segment008.png",
+      "width": 650
+    },
+    {
+      "name": "Pedestrian Crossing",
+      "path": "Assets/Art/HomewardSeamless/Segment009.png",
+      "width": 250
+    },
+    {
+      "name": "Homeward Block 00",
+      "path": "Assets/Art/HomewardSeamless/Segment010.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 01",
+      "path": "Assets/Art/HomewardSeamless/Segment011.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 02",
+      "path": "Assets/Art/HomewardSeamless/Segment012.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 03",
+      "path": "Assets/Art/HomewardSeamless/Segment013.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 04",
+      "path": "Assets/Art/HomewardSeamless/Segment014.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 05",
+      "path": "Assets/Art/HomewardSeamless/Segment015.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 06",
+      "path": "Assets/Art/HomewardSeamless/Segment016.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 07",
+      "path": "Assets/Art/HomewardSeamless/Segment017.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 08",
+      "path": "Assets/Art/HomewardSeamless/Segment018.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 09",
+      "path": "Assets/Art/HomewardSeamless/Segment019.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 10",
+      "path": "Assets/Art/HomewardSeamless/Segment020.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 11",
+      "path": "Assets/Art/HomewardSeamless/Segment021.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 12",
+      "path": "Assets/Art/HomewardSeamless/Segment022.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 13",
+      "path": "Assets/Art/HomewardSeamless/Segment023.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 14",
+      "path": "Assets/Art/HomewardSeamless/Segment024.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 15",
+      "path": "Assets/Art/HomewardSeamless/Segment025.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 16",
+      "path": "Assets/Art/HomewardSeamless/Segment026.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 17",
+      "path": "Assets/Art/HomewardSeamless/Segment027.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 18",
+      "path": "Assets/Art/HomewardSeamless/Segment028.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 19",
+      "path": "Assets/Art/HomewardSeamless/Segment029.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 20",
+      "path": "Assets/Art/HomewardSeamless/Segment030.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 21",
+      "path": "Assets/Art/HomewardSeamless/Segment031.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 22",
+      "path": "Assets/Art/HomewardSeamless/Segment032.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 23",
+      "path": "Assets/Art/HomewardSeamless/Segment033.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 24",
+      "path": "Assets/Art/HomewardSeamless/Segment034.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 25",
+      "path": "Assets/Art/HomewardSeamless/Segment035.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 26",
+      "path": "Assets/Art/HomewardSeamless/Segment036.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 27",
+      "path": "Assets/Art/HomewardSeamless/Segment037.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 28",
+      "path": "Assets/Art/HomewardSeamless/Segment038.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 29",
+      "path": "Assets/Art/HomewardSeamless/Segment039.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 30",
+      "path": "Assets/Art/HomewardSeamless/Segment040.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 31",
+      "path": "Assets/Art/HomewardSeamless/Segment041.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 32",
+      "path": "Assets/Art/HomewardSeamless/Segment042.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 33",
+      "path": "Assets/Art/HomewardSeamless/Segment043.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 34",
+      "path": "Assets/Art/HomewardSeamless/Segment044.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 35",
+      "path": "Assets/Art/HomewardSeamless/Segment045.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 36",
+      "path": "Assets/Art/HomewardSeamless/Segment046.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 37",
+      "path": "Assets/Art/HomewardSeamless/Segment047.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 38",
+      "path": "Assets/Art/HomewardSeamless/Segment048.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 39",
+      "path": "Assets/Art/HomewardSeamless/Segment049.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 40",
+      "path": "Assets/Art/HomewardSeamless/Segment050.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 41",
+      "path": "Assets/Art/HomewardSeamless/Segment051.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 42",
+      "path": "Assets/Art/HomewardSeamless/Segment052.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 43",
+      "path": "Assets/Art/HomewardSeamless/Segment053.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 44",
+      "path": "Assets/Art/HomewardSeamless/Segment054.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 45",
+      "path": "Assets/Art/HomewardSeamless/Segment055.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 46",
+      "path": "Assets/Art/HomewardSeamless/Segment056.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 47",
+      "path": "Assets/Art/HomewardSeamless/Segment057.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 48",
+      "path": "Assets/Art/HomewardSeamless/Segment058.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 49",
+      "path": "Assets/Art/HomewardSeamless/Segment059.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 50",
+      "path": "Assets/Art/HomewardSeamless/Segment060.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 51",
+      "path": "Assets/Art/HomewardSeamless/Segment061.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 52",
+      "path": "Assets/Art/HomewardSeamless/Segment062.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 53",
+      "path": "Assets/Art/HomewardSeamless/Segment063.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 54",
+      "path": "Assets/Art/HomewardSeamless/Segment064.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 55",
+      "path": "Assets/Art/HomewardSeamless/Segment065.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 56",
+      "path": "Assets/Art/HomewardSeamless/Segment066.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 57",
+      "path": "Assets/Art/HomewardSeamless/Segment067.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 58",
+      "path": "Assets/Art/HomewardSeamless/Segment068.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 59",
+      "path": "Assets/Art/HomewardSeamless/Segment069.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 60",
+      "path": "Assets/Art/HomewardSeamless/Segment070.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 61",
+      "path": "Assets/Art/HomewardSeamless/Segment071.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 62",
+      "path": "Assets/Art/HomewardSeamless/Segment072.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 63",
+      "path": "Assets/Art/HomewardSeamless/Segment073.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 64",
+      "path": "Assets/Art/HomewardSeamless/Segment074.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 65",
+      "path": "Assets/Art/HomewardSeamless/Segment075.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 66",
+      "path": "Assets/Art/HomewardSeamless/Segment076.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 67",
+      "path": "Assets/Art/HomewardSeamless/Segment077.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 68",
+      "path": "Assets/Art/HomewardSeamless/Segment078.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 69",
+      "path": "Assets/Art/HomewardSeamless/Segment079.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 70",
+      "path": "Assets/Art/HomewardSeamless/Segment080.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 71",
+      "path": "Assets/Art/HomewardSeamless/Segment081.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 72",
+      "path": "Assets/Art/HomewardSeamless/Segment082.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 73",
+      "path": "Assets/Art/HomewardSeamless/Segment083.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 74",
+      "path": "Assets/Art/HomewardSeamless/Segment084.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 75",
+      "path": "Assets/Art/HomewardSeamless/Segment085.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 76",
+      "path": "Assets/Art/HomewardSeamless/Segment086.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 77",
+      "path": "Assets/Art/HomewardSeamless/Segment087.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 78",
+      "path": "Assets/Art/HomewardSeamless/Segment088.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 79",
+      "path": "Assets/Art/HomewardSeamless/Segment089.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 80",
+      "path": "Assets/Art/HomewardSeamless/Segment090.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 81",
+      "path": "Assets/Art/HomewardSeamless/Segment091.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 82",
+      "path": "Assets/Art/HomewardSeamless/Segment092.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 83",
+      "path": "Assets/Art/HomewardSeamless/Segment093.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 84",
+      "path": "Assets/Art/HomewardSeamless/Segment094.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 85",
+      "path": "Assets/Art/HomewardSeamless/Segment095.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 86",
+      "path": "Assets/Art/HomewardSeamless/Segment096.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 87",
+      "path": "Assets/Art/HomewardSeamless/Segment097.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 88",
+      "path": "Assets/Art/HomewardSeamless/Segment098.png",
+      "width": 330
+    },
+    {
+      "name": "Homeward Block 89",
+      "path": "Assets/Art/HomewardSeamless/Segment099.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 90",
+      "path": "Assets/Art/HomewardSeamless/Segment100.png",
+      "width": 280
+    },
+    {
+      "name": "Homeward Block 91",
+      "path": "Assets/Art/HomewardSeamless/Segment101.png",
+      "width": 330
+    },
+    {
+      "name": "Cat Home End",
+      "path": "Assets/Art/HomewardSeamless/Segment102.png",
+      "width": 662
+    },
+    {
+      "name": "Right Garden Padding 0",
+      "path": "Assets/Art/HomewardSeamless/Segment103.png",
+      "width": 66
+    },
+    {
+      "name": "Right Garden Padding 1",
+      "path": "Assets/Art/HomewardSeamless/Segment104.png",
+      "width": 66
+    },
+    {
+      "name": "Right Garden Padding 2",
+      "path": "Assets/Art/HomewardSeamless/Segment105.png",
+      "width": 66
+    }
+  ]
+}

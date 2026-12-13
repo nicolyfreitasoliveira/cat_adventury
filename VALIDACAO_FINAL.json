@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-13",
+  "unity": "6000.5.8f1",
+  "tests": {
+    "total": 107,
+    "passed": 107,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 357.2668617
+  },
+  "camera": {
+    "orthographic_size": 6.5,
+    "level02_y": 4.92,
+    "level03_y": 6.22193,
+    "first_level_unchanged": true,
+    "horizontal_limits_and_smoothing_preserved": true
+  },
+  "build": {
+    "path": "00-Build-Windows/CatAdventure.exe",
+    "platform": "Windows x64",
+    "development": false,
+    "backend": "Mono",
+    "compression": "LZ4HC",
+    "pipeline_errors": 0,
+    "pipeline_warnings": 0,
+    "build_seconds": 95.32240519999999,
+    "file_count": 176,
+    "total_bytes": 148022854,
+    "largest_file": "CatAdventure_Data/data.unity3d",
+    "largest_bytes": 52549727,
+    "sha256_manifest": "00-Build-Windows/SHA256SUMS.txt",
+    "hashed_payload_files": 175,
+    "all_payload_hashes_verified": true,
+    "headless_startup": {
+      "status": "passed",
+      "process_started": true,
+      "seconds_observed": 20,
+      "no_graphics": true,
+      "natural_exit": false,
+      "terminated_by_test_harness": true,
+      "startup_error_count": 0,
+      "manual_graphical_review_pending": true
+    }
+  },
+  "references": {
+    "serialized_assets_checked": 275,
+    "build_scenes_checked": 5,
+    "missing_guids": 0,
+    "missing_scene_scripts": 0
+  },
+  "publication": {
+    "destination": "https://github.com/nicolyfreitasoliveira/cat_adventury",
+    "primary_distribution": "Code > Download ZIP",
+    "github_file_limit_bytes": 104857600,
+    "files_over_limit": [],
+    "files_over_warning_50_mib": [
+      "00-Build-Windows/CatAdventure_Data/data.unity3d"
+    ],
+    "credential_signature_findings": [],
+    "personal_absolute_user_path_findings": [],
+    "local_history_and_caches_excluded": true,
+    "public_file_count_excluding_report_updates": 1220,
+    "public_bytes_excluding_report_updates": 215418758
+  },
+  "repository": {
+    "local_branch": "main",
+    "local_branches_from_loose_refs": [
+      "main"
+    ],
+    "tracked_index_entries": 1,
+    "tracked_modified_vs_index": [
+      "README.md"
+    ],
+    "tracked_missing": [],
+    "public_files_not_in_index_count": 1219,
+    "git_commands_executed": false,
+    "index_or_refs_modified": false,
+    "remote_state_refreshed": false,
+    "commit_and_push_wait_for_authorization": true
+  },
+  "manual_pending": [
+    "Conferir executável Windows e câmera final nas fases 2 e 3."
+  ]
+}

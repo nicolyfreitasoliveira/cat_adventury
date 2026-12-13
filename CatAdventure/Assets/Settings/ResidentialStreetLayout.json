@@ -1,0 +1,4436 @@
+{
+    "pixelScale": 0.02800000086426735,
+    "exit": 750.0,
+    "platforms": [
+        {
+            "name": "Platform Street Park Exit Start / Fountain 235",
+            "kind": "Fountain",
+            "sourceLeft": 235.0,
+            "sourceRight": 387.0,
+            "sourceTop": 477.0,
+            "left": -9.420000076293946,
+            "right": -5.163999557495117,
+            "top": 1.540000081062317
+        },
+        {
+            "name": "Platform Street Park Exit Start / Bench 410",
+            "kind": "Bench",
+            "sourceLeft": 410.0,
+            "sourceRight": 494.0,
+            "sourceTop": 496.0,
+            "left": -4.5199995040893559,
+            "right": -2.167999505996704,
+            "top": 1.0080000162124634
+        },
+        {
+            "name": "Platform Street Park Exit Start / Small wall 200",
+            "kind": "Small wall",
+            "sourceLeft": 200.0,
+            "sourceRight": 236.0,
+            "sourceTop": 454.0,
+            "left": -10.399999618530274,
+            "right": -9.392000198364258,
+            "top": 2.184000015258789
+        },
+        {
+            "name": "Platform Street Park Exit Start / Small wall 534",
+            "kind": "Small wall",
+            "sourceLeft": 534.0,
+            "sourceRight": 570.0,
+            "sourceTop": 454.0,
+            "left": -1.0479995012283326,
+            "right": -0.03999950736761093,
+            "top": 2.184000015258789
+        },
+        {
+            "name": "Platform Street Park Exit Start / Mailbox 666",
+            "kind": "Mailbox",
+            "sourceLeft": 666.0,
+            "sourceRight": 705.0,
+            "sourceTop": 449.0,
+            "left": 2.648000478744507,
+            "right": 3.7400007247924806,
+            "top": 2.324000120162964
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 3.8800010681152345,
+            "right": 4.468000888824463,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 4.440001010894775,
+            "right": 5.448000907897949,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 5.392001152038574,
+            "right": 7.380001068115234,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 7.576001167297363,
+            "right": 8.612001419067383,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 9.928001403808594,
+            "right": 11.30000114440918,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 11.412001609802246,
+            "right": 12.560001373291016,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 00 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 13.316000938415528,
+            "right": 16.424001693725587,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 17.23600196838379,
+            "right": 18.91600227355957,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 17.348003387451173,
+            "right": 19.64400291442871,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 19.6720027923584,
+            "right": 20.540002822875978,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 20.316003799438478,
+            "right": 22.696002960205079,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 22.640003204345704,
+            "right": 24.320003509521486,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 24.60000228881836,
+            "right": 27.40000343322754,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 29.248003005981447,
+            "right": 30.14400291442871,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 30.200002670288087,
+            "right": 31.908002853393556,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 01 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 31.908002853393556,
+            "right": 33.224002838134769,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 34.23200607299805,
+            "right": 35.91200637817383,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 34.3440055847168,
+            "right": 36.6400032043457,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 36.668006896972659,
+            "right": 37.536006927490237,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 37.31200408935547,
+            "right": 39.6920051574707,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 39.63600540161133,
+            "right": 41.31600570678711,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 41.596004486083987,
+            "right": 44.39600372314453,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 46.2440071105957,
+            "right": 47.14000701904297,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 47.196006774902347,
+            "right": 48.90400695800781,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 02 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 48.90400695800781,
+            "right": 50.22000503540039,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 50.61200714111328,
+            "right": 51.200008392333987,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 51.1720085144043,
+            "right": 52.18000793457031,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 52.12400817871094,
+            "right": 54.11200714111328,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 54.308006286621097,
+            "right": 55.3440055847168,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 56.66000747680664,
+            "right": 58.03200912475586,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 58.14400863647461,
+            "right": 59.29200744628906,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 03 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 60.04800796508789,
+            "right": 63.156005859375,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 63.96800994873047,
+            "right": 65.64801025390625,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 64.08000946044922,
+            "right": 66.37600708007813,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 66.40400695800781,
+            "right": 67.27201080322266,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 67.04801177978516,
+            "right": 69.42800903320313,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 69.37200927734375,
+            "right": 71.05200958251953,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 71.3320083618164,
+            "right": 74.13201141357422,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 75.98001098632813,
+            "right": 76.87600708007813,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 76.9320068359375,
+            "right": 78.64000701904297,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 04 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 78.64000701904297,
+            "right": 79.95600891113281,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 80.34800720214844,
+            "right": 80.93600463867188,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 80.90800476074219,
+            "right": 81.91600799560547,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 81.8600082397461,
+            "right": 83.84800720214844,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 84.04400634765625,
+            "right": 85.08000946044922,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 86.39600372314453,
+            "right": 87.76800537109375,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 87.8800048828125,
+            "right": 89.02800750732422,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 05 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 89.78400421142578,
+            "right": 92.89200592041016,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 93.08800506591797,
+            "right": 93.6760025024414,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 93.64800262451172,
+            "right": 94.656005859375,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 94.60000610351563,
+            "right": 96.58800506591797,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 96.78400421142578,
+            "right": 97.82000732421875,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 99.13600158691406,
+            "right": 100.50800323486328,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 100.62000274658203,
+            "right": 101.76800537109375,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 06 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 102.52400207519531,
+            "right": 105.63200378417969,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 106.44400024414063,
+            "right": 108.1240005493164,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 106.55599975585938,
+            "right": 108.85200500488281,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 108.8800048828125,
+            "right": 109.74800109863281,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 109.52400207519531,
+            "right": 111.90399932861328,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 111.8479995727539,
+            "right": 113.52799987792969,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 113.8080062866211,
+            "right": 116.60800170898438,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 118.45600128173828,
+            "right": 119.35200500488281,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 119.40800476074219,
+            "right": 121.11600494384766,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 07 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 121.11600494384766,
+            "right": 122.4320068359375,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 122.82400512695313,
+            "right": 123.41200256347656,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 123.38400268554688,
+            "right": 124.39200592041016,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 124.33600616455078,
+            "right": 126.32400512695313,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 126.52000427246094,
+            "right": 127.5560073852539,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 128.87200927734376,
+            "right": 130.24400329589845,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 130.3560028076172,
+            "right": 131.50399780273438,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 08 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 132.260009765625,
+            "right": 135.36801147460938,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 136.1800079345703,
+            "right": 137.86001586914063,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 136.29200744628907,
+            "right": 138.5880126953125,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 138.6160125732422,
+            "right": 139.4840087890625,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 139.260009765625,
+            "right": 141.6400146484375,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 141.58401489257813,
+            "right": 143.26400756835938,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 143.54400634765626,
+            "right": 146.34400939941407,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 148.1920166015625,
+            "right": 149.0880126953125,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 149.14401245117188,
+            "right": 150.8520050048828,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 09 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 150.8520050048828,
+            "right": 152.1680145263672,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 153.17601013183595,
+            "right": 154.85601806640626,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 153.2880096435547,
+            "right": 155.58401489257813,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 155.6120147705078,
+            "right": 156.48001098632813,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 156.25601196289063,
+            "right": 158.63601684570313,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 158.58001708984376,
+            "right": 160.260009765625,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 160.54000854492188,
+            "right": 163.3400115966797,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 165.18801879882813,
+            "right": 166.08401489257813,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 166.1400146484375,
+            "right": 167.84800720214845,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 10 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 167.84800720214845,
+            "right": 169.1640167236328,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 169.55601501464845,
+            "right": 170.14401245117188,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 170.1160125732422,
+            "right": 171.12400817871095,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 171.06800842285157,
+            "right": 173.05601501464845,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 173.25201416015626,
+            "right": 174.2880096435547,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 175.60401916503907,
+            "right": 176.97601318359376,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 177.0880126953125,
+            "right": 178.2360076904297,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 11 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 178.9920196533203,
+            "right": 182.1000213623047,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 182.91201782226563,
+            "right": 184.59202575683595,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 183.02401733398438,
+            "right": 185.3200225830078,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 185.3480224609375,
+            "right": 186.2160186767578,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 185.9920196533203,
+            "right": 188.3720245361328,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 188.31602478027345,
+            "right": 189.9960174560547,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 190.27601623535157,
+            "right": 193.07601928710938,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 194.9240264892578,
+            "right": 195.8200225830078,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 195.8760223388672,
+            "right": 197.58401489257813,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 12 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 197.58401489257813,
+            "right": 198.9000244140625,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 199.29202270507813,
+            "right": 199.88002014160157,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 199.85202026367188,
+            "right": 200.86001586914063,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 200.80401611328126,
+            "right": 202.79202270507813,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 202.98802185058595,
+            "right": 204.02401733398438,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 205.34002685546876,
+            "right": 206.71202087402345,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 206.8240203857422,
+            "right": 207.97201538085938,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 13 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 208.72802734375,
+            "right": 211.83602905273438,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 212.0320281982422,
+            "right": 212.62002563476563,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 212.59202575683595,
+            "right": 213.6000213623047,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 213.5440216064453,
+            "right": 215.5320281982422,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 215.72802734375,
+            "right": 216.76402282714845,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 218.0800323486328,
+            "right": 219.4520263671875,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 219.56402587890626,
+            "right": 220.71202087402345,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 14 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 221.46803283691407,
+            "right": 224.57603454589845,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 225.38803100585938,
+            "right": 227.0680389404297,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 225.50003051757813,
+            "right": 227.79603576660157,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 227.82403564453126,
+            "right": 228.69203186035157,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 228.46803283691407,
+            "right": 230.84803771972657,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 230.7920379638672,
+            "right": 232.47203063964845,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 232.7520294189453,
+            "right": 235.55203247070313,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 237.40003967285157,
+            "right": 238.29603576660157,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 238.35203552246095,
+            "right": 240.06002807617188,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 15 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 240.06002807617188,
+            "right": 241.37603759765626,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 241.76803588867188,
+            "right": 242.3560333251953,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 242.32803344726563,
+            "right": 243.33602905273438,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 243.280029296875,
+            "right": 245.26803588867188,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 245.4640350341797,
+            "right": 246.50003051757813,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 247.8160400390625,
+            "right": 249.1880340576172,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 249.30003356933595,
+            "right": 250.44802856445313,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 16 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 251.20404052734376,
+            "right": 254.31204223632813,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 255.12403869628907,
+            "right": 256.8040466308594,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 255.2360382080078,
+            "right": 257.53204345703127,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 257.5600280761719,
+            "right": 258.42803955078127,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 258.20404052734377,
+            "right": 260.58404541015627,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 260.5280456542969,
+            "right": 262.2080383300781,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 262.488037109375,
+            "right": 265.2880554199219,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 267.13604736328127,
+            "right": 268.03204345703127,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 268.0880432128906,
+            "right": 269.7960510253906,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 17 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 269.7960510253906,
+            "right": 271.1120300292969,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 272.1200256347656,
+            "right": 273.8000183105469,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 272.2320251464844,
+            "right": 274.52801513671877,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 274.5560302734375,
+            "right": 275.4240417480469,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 275.2000427246094,
+            "right": 277.58001708984377,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 277.5240173339844,
+            "right": 279.20404052734377,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 279.4840393066406,
+            "right": 282.2840270996094,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 284.13201904296877,
+            "right": 285.02801513671877,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 285.0840148925781,
+            "right": 286.7920227050781,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 18 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 286.7920227050781,
+            "right": 288.1080322265625,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 288.5000305175781,
+            "right": 289.0880432128906,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 289.0600280761719,
+            "right": 290.0680236816406,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 290.01202392578127,
+            "right": 292.0000305175781,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 292.196044921875,
+            "right": 293.2320251464844,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 294.54803466796877,
+            "right": 295.9200439453125,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 296.03204345703127,
+            "right": 297.1800231933594,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 19 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 297.93603515625,
+            "right": 301.0440368652344,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 301.85601806640627,
+            "right": 303.5360107421875,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 301.968017578125,
+            "right": 304.2640075683594,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 304.2920227050781,
+            "right": 305.1600341796875,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 304.93603515625,
+            "right": 307.3160095214844,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 307.260009765625,
+            "right": 308.9400329589844,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 309.22003173828127,
+            "right": 312.02001953125,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 313.8680114746094,
+            "right": 314.7640075683594,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 314.82000732421877,
+            "right": 316.52801513671877,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 20 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 316.52801513671877,
+            "right": 317.8440246582031,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 318.23602294921877,
+            "right": 318.82403564453127,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 318.7960205078125,
+            "right": 319.80401611328127,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 319.7480163574219,
+            "right": 321.73602294921877,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 321.9320373535156,
+            "right": 322.968017578125,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 324.2840270996094,
+            "right": 325.6560363769531,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 325.7680358886719,
+            "right": 326.916015625,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 21 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 327.6720275878906,
+            "right": 330.780029296875,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 330.97601318359377,
+            "right": 331.56402587890627,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 331.5360107421875,
+            "right": 332.54400634765627,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 332.4880065917969,
+            "right": 334.47601318359377,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 334.6720275878906,
+            "right": 335.7080078125,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 337.0240173339844,
+            "right": 338.3960266113281,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 338.5080261230469,
+            "right": 339.656005859375,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 22 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 340.4120178222656,
+            "right": 343.52001953125,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 344.3320007324219,
+            "right": 346.0119934082031,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 344.4440002441406,
+            "right": 346.739990234375,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 346.76800537109377,
+            "right": 347.6360168457031,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 347.4120178222656,
+            "right": 349.7919921875,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 349.7359924316406,
+            "right": 351.416015625,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 351.6960144042969,
+            "right": 354.4960021972656,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 356.343994140625,
+            "right": 357.239990234375,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 357.2959899902344,
+            "right": 359.0039978027344,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 23 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 359.0039978027344,
+            "right": 360.32000732421877,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 360.7120056152344,
+            "right": 361.3000183105469,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 361.2720031738281,
+            "right": 362.2799987792969,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 362.2239990234375,
+            "right": 364.2120056152344,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 364.40802001953127,
+            "right": 365.4440002441406,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 366.760009765625,
+            "right": 368.13201904296877,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 368.2440185546875,
+            "right": 369.3919982910156,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 24 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 370.14801025390627,
+            "right": 373.2560119628906,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 374.0679931640625,
+            "right": 375.74798583984377,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 374.17999267578127,
+            "right": 376.4759826660156,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 376.5039978027344,
+            "right": 377.37200927734377,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 377.14801025390627,
+            "right": 379.5279846191406,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 379.47198486328127,
+            "right": 381.1520080566406,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 381.4320068359375,
+            "right": 384.23199462890627,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 386.0799865722656,
+            "right": 386.9759826660156,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 387.031982421875,
+            "right": 388.739990234375,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 25 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 388.739990234375,
+            "right": 390.0559997558594,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 391.0639953613281,
+            "right": 392.7439880371094,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 391.1759948730469,
+            "right": 393.47198486328127,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 393.5,
+            "right": 394.3680114746094,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 394.1440124511719,
+            "right": 396.52398681640627,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 396.4679870605469,
+            "right": 398.14801025390627,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 398.4280090332031,
+            "right": 401.2279968261719,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 403.07598876953127,
+            "right": 403.97198486328127,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 404.0279846191406,
+            "right": 405.7359924316406,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 26 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 405.7359924316406,
+            "right": 407.052001953125,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 407.4440002441406,
+            "right": 408.0320129394531,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 408.0039978027344,
+            "right": 409.0119934082031,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 408.95599365234377,
+            "right": 410.9440002441406,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 411.1400146484375,
+            "right": 412.1759948730469,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 413.49200439453127,
+            "right": 414.864013671875,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 414.97601318359377,
+            "right": 416.1239929199219,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 27 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 416.8800048828125,
+            "right": 419.9880065917969,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 420.79998779296877,
+            "right": 422.47998046875,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 420.9119873046875,
+            "right": 423.2079772949219,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 423.2359924316406,
+            "right": 424.10400390625,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 423.8800048828125,
+            "right": 426.2599792480469,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 426.2039794921875,
+            "right": 427.8840026855469,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 428.16400146484377,
+            "right": 430.9639892578125,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 432.8119812011719,
+            "right": 433.7079772949219,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 433.76397705078127,
+            "right": 435.47198486328127,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 28 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 435.47198486328127,
+            "right": 436.7879943847656,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 437.17999267578127,
+            "right": 437.76800537109377,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 437.739990234375,
+            "right": 438.74798583984377,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 438.6919860839844,
+            "right": 440.67999267578127,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 440.8760070800781,
+            "right": 441.9119873046875,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 443.2279968261719,
+            "right": 444.6000061035156,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 444.7120056152344,
+            "right": 445.8599853515625,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 29 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 446.6159973144531,
+            "right": 449.7239990234375,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 449.91998291015627,
+            "right": 450.50799560546877,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 450.47998046875,
+            "right": 451.48797607421877,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 451.4319763183594,
+            "right": 453.41998291015627,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 453.6159973144531,
+            "right": 454.6519775390625,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 455.9679870605469,
+            "right": 457.3399963378906,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 457.4519958496094,
+            "right": 458.5999755859375,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 30 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 459.3559875488281,
+            "right": 462.4639892578125,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 463.2759704589844,
+            "right": 464.9559631347656,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 463.3879699707031,
+            "right": 465.6839599609375,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 465.71197509765627,
+            "right": 466.5799865722656,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 466.3559875488281,
+            "right": 468.7359619140625,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 468.6799621582031,
+            "right": 470.3599853515625,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 470.6399841308594,
+            "right": 473.4399719238281,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 475.2879638671875,
+            "right": 476.1839599609375,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 476.2399597167969,
+            "right": 477.9479675292969,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 31 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 477.9479675292969,
+            "right": 479.26397705078127,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 479.6559753417969,
+            "right": 480.2439880371094,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 480.2159729003906,
+            "right": 481.2239685058594,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 481.16796875,
+            "right": 483.1559753417969,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 483.35198974609377,
+            "right": 484.3879699707031,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 485.7039794921875,
+            "right": 487.07598876953127,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 487.18798828125,
+            "right": 488.3359680175781,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 32 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 489.09197998046877,
+            "right": 492.1999816894531,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 493.011962890625,
+            "right": 494.69195556640627,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 493.12396240234377,
+            "right": 495.4199523925781,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 495.4479675292969,
+            "right": 496.31597900390627,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 496.09197998046877,
+            "right": 498.4719543457031,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 498.41595458984377,
+            "right": 500.0959777832031,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 500.3759765625,
+            "right": 503.17596435546877,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 505.0239562988281,
+            "right": 505.9199523925781,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 505.9759521484375,
+            "right": 507.6839599609375,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 33 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 507.6839599609375,
+            "right": 508.9999694824219,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 510.0079650878906,
+            "right": 511.6879577636719,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 510.1199645996094,
+            "right": 512.4159545898438,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 512.4439697265625,
+            "right": 513.3119506835938,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 513.0879516601563,
+            "right": 515.4679565429688,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 515.4119873046875,
+            "right": 517.0919799804688,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 517.3719482421875,
+            "right": 520.1719970703125,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 522.0199584960938,
+            "right": 522.9159545898438,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 522.9719848632813,
+            "right": 524.6799926757813,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 34 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 524.6799926757813,
+            "right": 525.9959716796875,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 526.387939453125,
+            "right": 526.9759521484375,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 526.9479370117188,
+            "right": 527.9559326171875,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 527.8999633789063,
+            "right": 529.887939453125,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 530.0839233398438,
+            "right": 531.1199340820313,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 532.4359130859375,
+            "right": 533.8079223632813,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 533.919921875,
+            "right": 535.0679321289063,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 35 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 535.8239135742188,
+            "right": 538.9319458007813,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 539.7439575195313,
+            "right": 541.4239501953125,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 539.85595703125,
+            "right": 542.1519165039063,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 542.179931640625,
+            "right": 543.0479125976563,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 542.8239135742188,
+            "right": 545.2039184570313,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 545.14794921875,
+            "right": 546.8279418945313,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 547.10791015625,
+            "right": 549.907958984375,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 551.7559204101563,
+            "right": 552.6519165039063,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 552.7079467773438,
+            "right": 554.4159545898438,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 36 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 554.4159545898438,
+            "right": 555.73193359375,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 556.1239013671875,
+            "right": 556.7119140625,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 556.6838989257813,
+            "right": 557.69189453125,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 557.6359252929688,
+            "right": 559.6239013671875,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 559.8198852539063,
+            "right": 560.8558959960938,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 562.171875,
+            "right": 563.5438842773438,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 563.6558837890625,
+            "right": 564.8038940429688,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 37 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 565.5598754882813,
+            "right": 568.6679077148438,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 568.8638916015625,
+            "right": 569.451904296875,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 569.4238891601563,
+            "right": 570.431884765625,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 570.3759155273438,
+            "right": 572.3638916015625,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 572.5598754882813,
+            "right": 573.5958862304688,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 574.911865234375,
+            "right": 576.2838745117188,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 576.3958740234375,
+            "right": 577.5438842773438,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 38 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 578.2998657226563,
+            "right": 581.4078979492188,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 582.2199096679688,
+            "right": 583.89990234375,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 582.3319091796875,
+            "right": 584.6278686523438,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 584.6558837890625,
+            "right": 585.5238647460938,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 585.2998657226563,
+            "right": 587.6798706054688,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 587.6239013671875,
+            "right": 589.3038940429688,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 589.5838623046875,
+            "right": 592.3839111328125,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 594.2318725585938,
+            "right": 595.1278686523438,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 595.1838989257813,
+            "right": 596.8919067382813,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 39 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 596.8919067382813,
+            "right": 598.2078857421875,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 598.599853515625,
+            "right": 599.1878662109375,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 599.1598510742188,
+            "right": 600.1678466796875,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 600.1118774414063,
+            "right": 602.099853515625,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 602.2958374023438,
+            "right": 603.3318481445313,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 604.6478271484375,
+            "right": 606.0198364257813,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 606.1318359375,
+            "right": 607.2798461914063,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 40 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 608.0358276367188,
+            "right": 611.1438598632813,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 611.9558715820313,
+            "right": 613.6358642578125,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 612.06787109375,
+            "right": 614.3638305664063,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 614.391845703125,
+            "right": 615.2598266601563,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 615.0358276367188,
+            "right": 617.4158325195313,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 617.35986328125,
+            "right": 619.0398559570313,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 619.31982421875,
+            "right": 622.119873046875,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 623.9678344726563,
+            "right": 624.8638305664063,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 624.9198608398438,
+            "right": 626.6278686523438,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 41 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 626.6278686523438,
+            "right": 627.94384765625,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 628.9518432617188,
+            "right": 630.6318359375,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 629.0638427734375,
+            "right": 631.3598022460938,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 631.3878173828125,
+            "right": 632.2557983398438,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 632.0317993164063,
+            "right": 634.4118041992188,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 634.3558349609375,
+            "right": 636.0358276367188,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 636.3157958984375,
+            "right": 639.1158447265625,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 640.9638061523438,
+            "right": 641.8598022460938,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 641.9158325195313,
+            "right": 643.6238403320313,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 42 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 643.6238403320313,
+            "right": 644.9398193359375,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 645.331787109375,
+            "right": 645.9197998046875,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 645.8917846679688,
+            "right": 646.8997802734375,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 646.8438110351563,
+            "right": 648.831787109375,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 649.0277709960938,
+            "right": 650.0637817382813,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 651.3797607421875,
+            "right": 652.7517700195313,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 652.86376953125,
+            "right": 654.0117797851563,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 43 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 654.7677612304688,
+            "right": 657.8757934570313,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 658.6878051757813,
+            "right": 660.3677978515625,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 658.7998046875,
+            "right": 661.0957641601563,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 661.123779296875,
+            "right": 661.9917602539063,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 661.7677612304688,
+            "right": 664.1477661132813,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 664.091796875,
+            "right": 665.7717895507813,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 666.0517578125,
+            "right": 668.851806640625,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 670.6997680664063,
+            "right": 671.5957641601563,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 671.6517944335938,
+            "right": 673.3598022460938,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 44 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 673.3598022460938,
+            "right": 674.67578125,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 675.0677490234375,
+            "right": 675.65576171875,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 675.6277465820313,
+            "right": 676.6357421875,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 676.5797729492188,
+            "right": 678.5677490234375,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 678.7637329101563,
+            "right": 679.7997436523438,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 681.11572265625,
+            "right": 682.4877319335938,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 682.5997314453125,
+            "right": 683.7477416992188,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 45 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 684.5037231445313,
+            "right": 687.6117553710938,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 687.8077392578125,
+            "right": 688.395751953125,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 688.3677368164063,
+            "right": 689.375732421875,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 689.3197631835938,
+            "right": 691.3077392578125,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 691.5037231445313,
+            "right": 692.5397338867188,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 693.855712890625,
+            "right": 695.2277221679688,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 695.3397216796875,
+            "right": 696.4877319335938,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 46 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 697.2437133789063,
+            "right": 700.3517456054688,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 701.1637573242188,
+            "right": 702.84375,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 701.2757568359375,
+            "right": 703.5717163085938,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 703.5997314453125,
+            "right": 704.4677124023438,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 704.2437133789063,
+            "right": 706.6237182617188,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 706.5677490234375,
+            "right": 708.2477416992188,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 708.5277099609375,
+            "right": 711.3277587890625,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 713.1757202148438,
+            "right": 714.0717163085938,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 714.1277465820313,
+            "right": 715.8357543945313,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 47 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 715.8357543945313,
+            "right": 717.1517333984375,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Fence 710",
+            "kind": "Fence",
+            "sourceLeft": 710.0,
+            "sourceRight": 731.0,
+            "sourceTop": 458.0,
+            "left": 717.543701171875,
+            "right": 718.1317138671875,
+            "top": 2.072000026702881
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Yellow car hood 730",
+            "kind": "Yellow car hood",
+            "sourceLeft": 730.0,
+            "sourceRight": 766.0,
+            "sourceTop": 482.0,
+            "left": 718.1036987304688,
+            "right": 719.1116943359375,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Yellow car roof 764",
+            "kind": "Yellow car roof",
+            "sourceLeft": 764.0,
+            "sourceRight": 835.0,
+            "sourceTop": 438.0,
+            "left": 719.0557250976563,
+            "right": 721.043701171875,
+            "top": 2.631999969482422
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Yellow car trunk 842",
+            "kind": "Yellow car trunk",
+            "sourceLeft": 842.0,
+            "sourceRight": 879.0,
+            "sourceTop": 482.0,
+            "left": 721.2396850585938,
+            "right": 722.2756958007813,
+            "top": 1.4000000953674317
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Green bin 926",
+            "kind": "Green bin",
+            "sourceLeft": 926.0,
+            "sourceRight": 975.0,
+            "sourceTop": 466.0,
+            "left": 723.5916748046875,
+            "right": 724.9636840820313,
+            "top": 1.8480000495910645
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Blue bin 979",
+            "kind": "Blue bin",
+            "sourceLeft": 979.0,
+            "sourceRight": 1020.0,
+            "sourceTop": 469.0,
+            "left": 725.07568359375,
+            "right": 726.2236938476563,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 48 / Small wall 1047",
+            "kind": "Small wall",
+            "sourceLeft": 1047.0,
+            "sourceRight": 1158.0,
+            "sourceTop": 469.0,
+            "left": 726.9796752929688,
+            "right": 730.0877075195313,
+            "top": 1.7640000581741334
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Wooden crate 1187",
+            "kind": "Wooden crate",
+            "sourceLeft": 1187.0,
+            "sourceRight": 1247.0,
+            "sourceTop": 478.0,
+            "left": 730.8997192382813,
+            "right": 732.5797119140625,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Fence 1191",
+            "kind": "Fence",
+            "sourceLeft": 1191.0,
+            "sourceRight": 1273.0,
+            "sourceTop": 456.0,
+            "left": 731.01171875,
+            "right": 733.3076782226563,
+            "top": 2.128000020980835
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Red car trunk 1274",
+            "kind": "Red car trunk",
+            "sourceLeft": 1274.0,
+            "sourceRight": 1305.0,
+            "sourceTop": 478.0,
+            "left": 733.335693359375,
+            "right": 734.2036743164063,
+            "top": 1.5120000839233399
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Red car roof 1297",
+            "kind": "Red car roof",
+            "sourceLeft": 1297.0,
+            "sourceRight": 1382.0,
+            "sourceTop": 431.0,
+            "left": 733.9796752929688,
+            "right": 736.3596801757813,
+            "top": 2.828000068664551
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Red car hood 1380",
+            "kind": "Red car hood",
+            "sourceLeft": 1380.0,
+            "sourceRight": 1440.0,
+            "sourceTop": 480.0,
+            "left": 736.3037109375,
+            "right": 737.9837036132813,
+            "top": 1.4560000896453858
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Fence 1450",
+            "kind": "Fence",
+            "sourceLeft": 1450.0,
+            "sourceRight": 1550.0,
+            "sourceTop": 457.0,
+            "left": 738.263671875,
+            "right": 741.063720703125,
+            "top": 2.1000001430511476
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Blue car trunk 1616",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1616.0,
+            "sourceRight": 1648.0,
+            "sourceTop": 486.0,
+            "left": 742.9116821289063,
+            "right": 743.8076782226563,
+            "top": 1.2879999876022339
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Blue car roof 1650",
+            "kind": "Blue car roof",
+            "sourceLeft": 1650.0,
+            "sourceRight": 1711.0,
+            "sourceTop": 453.0,
+            "left": 743.8637084960938,
+            "right": 745.5717163085938,
+            "top": 2.2120001316070558
+        },
+        {
+            "name": "Platform Street Residential Block 49 / Blue car hood 1711",
+            "kind": "Blue car hood",
+            "sourceLeft": 1711.0,
+            "sourceRight": 1758.0,
+            "sourceTop": 486.0,
+            "left": 745.5717163085938,
+            "right": 746.8876953125,
+            "top": 1.2879999876022339
+        }
+    ],
+    "segments": [
+        {
+            "name": "Park Exit Start",
+            "sourceLeft": 0.0,
+            "sourceRight": 710.0,
+            "left": -16.0,
+            "right": 3.8800010681152345
+        },
+        {
+            "name": "Residential Block 00",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 3.8800010681152345,
+            "right": 16.62000274658203
+        },
+        {
+            "name": "Residential Block 01",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 16.62000274658203,
+            "right": 33.616004943847659
+        },
+        {
+            "name": "Residential Block 02",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 33.616004943847659,
+            "right": 50.61200714111328
+        },
+        {
+            "name": "Residential Block 03",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 50.61200714111328,
+            "right": 63.35200881958008
+        },
+        {
+            "name": "Residential Block 04",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 63.35200881958008,
+            "right": 80.34800720214844
+        },
+        {
+            "name": "Residential Block 05",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 80.34800720214844,
+            "right": 93.08800506591797
+        },
+        {
+            "name": "Residential Block 06",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 93.08800506591797,
+            "right": 105.8280029296875
+        },
+        {
+            "name": "Residential Block 07",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 105.8280029296875,
+            "right": 122.82400512695313
+        },
+        {
+            "name": "Residential Block 08",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 122.82400512695313,
+            "right": 135.5640106201172
+        },
+        {
+            "name": "Residential Block 09",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 135.5640106201172,
+            "right": 152.5600128173828
+        },
+        {
+            "name": "Residential Block 10",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 152.5600128173828,
+            "right": 169.55601501464845
+        },
+        {
+            "name": "Residential Block 11",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 169.55601501464845,
+            "right": 182.2960205078125
+        },
+        {
+            "name": "Residential Block 12",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 182.2960205078125,
+            "right": 199.29202270507813
+        },
+        {
+            "name": "Residential Block 13",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 199.29202270507813,
+            "right": 212.0320281982422
+        },
+        {
+            "name": "Residential Block 14",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 212.0320281982422,
+            "right": 224.77203369140626
+        },
+        {
+            "name": "Residential Block 15",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 224.77203369140626,
+            "right": 241.76803588867188
+        },
+        {
+            "name": "Residential Block 16",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 241.76803588867188,
+            "right": 254.50804138183595
+        },
+        {
+            "name": "Residential Block 17",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 254.50804138183595,
+            "right": 271.5040283203125
+        },
+        {
+            "name": "Residential Block 18",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 271.5040283203125,
+            "right": 288.5000305175781
+        },
+        {
+            "name": "Residential Block 19",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 288.5000305175781,
+            "right": 301.2400207519531
+        },
+        {
+            "name": "Residential Block 20",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 301.2400207519531,
+            "right": 318.23602294921877
+        },
+        {
+            "name": "Residential Block 21",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 318.23602294921877,
+            "right": 330.97601318359377
+        },
+        {
+            "name": "Residential Block 22",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 330.97601318359377,
+            "right": 343.71600341796877
+        },
+        {
+            "name": "Residential Block 23",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 343.71600341796877,
+            "right": 360.7120056152344
+        },
+        {
+            "name": "Residential Block 24",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 360.7120056152344,
+            "right": 373.4519958496094
+        },
+        {
+            "name": "Residential Block 25",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 373.4519958496094,
+            "right": 390.447998046875
+        },
+        {
+            "name": "Residential Block 26",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 390.447998046875,
+            "right": 407.4440002441406
+        },
+        {
+            "name": "Residential Block 27",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 407.4440002441406,
+            "right": 420.1839904785156
+        },
+        {
+            "name": "Residential Block 28",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 420.1839904785156,
+            "right": 437.17999267578127
+        },
+        {
+            "name": "Residential Block 29",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 437.17999267578127,
+            "right": 449.91998291015627
+        },
+        {
+            "name": "Residential Block 30",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 449.91998291015627,
+            "right": 462.65997314453127
+        },
+        {
+            "name": "Residential Block 31",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 462.65997314453127,
+            "right": 479.6559753417969
+        },
+        {
+            "name": "Residential Block 32",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 479.6559753417969,
+            "right": 492.3959655761719
+        },
+        {
+            "name": "Residential Block 33",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 492.3959655761719,
+            "right": 509.3919677734375
+        },
+        {
+            "name": "Residential Block 34",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 509.3919677734375,
+            "right": 526.387939453125
+        },
+        {
+            "name": "Residential Block 35",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 526.387939453125,
+            "right": 539.1279296875
+        },
+        {
+            "name": "Residential Block 36",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 539.1279296875,
+            "right": 556.1239013671875
+        },
+        {
+            "name": "Residential Block 37",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 556.1239013671875,
+            "right": 568.8638916015625
+        },
+        {
+            "name": "Residential Block 38",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 568.8638916015625,
+            "right": 581.6038818359375
+        },
+        {
+            "name": "Residential Block 39",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 581.6038818359375,
+            "right": 598.599853515625
+        },
+        {
+            "name": "Residential Block 40",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 598.599853515625,
+            "right": 611.33984375
+        },
+        {
+            "name": "Residential Block 41",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 611.33984375,
+            "right": 628.3358154296875
+        },
+        {
+            "name": "Residential Block 42",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 628.3358154296875,
+            "right": 645.331787109375
+        },
+        {
+            "name": "Residential Block 43",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 645.331787109375,
+            "right": 658.07177734375
+        },
+        {
+            "name": "Residential Block 44",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 658.07177734375,
+            "right": 675.0677490234375
+        },
+        {
+            "name": "Residential Block 45",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 675.0677490234375,
+            "right": 687.8077392578125
+        },
+        {
+            "name": "Residential Block 46",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 687.8077392578125,
+            "right": 700.5477294921875
+        },
+        {
+            "name": "Residential Block 47",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 700.5477294921875,
+            "right": 717.543701171875
+        },
+        {
+            "name": "Residential Block 48",
+            "sourceLeft": 710.0,
+            "sourceRight": 1165.0,
+            "left": 717.543701171875,
+            "right": 730.28369140625
+        },
+        {
+            "name": "Residential Block 49",
+            "sourceLeft": 1165.0,
+            "sourceRight": 1772.0,
+            "left": 730.28369140625,
+            "right": 747.2796630859375
+        },
+        {
+            "name": "Alley End",
+            "sourceLeft": 1772.0,
+            "sourceRight": 2172.0,
+            "left": 747.2796630859375,
+            "right": 758.4796752929688
+        },
+        {
+            "name": "Right House Tail 1",
+            "sourceLeft": 2000.0,
+            "sourceRight": 2172.0,
+            "left": 758.4796752929688,
+            "right": 763.295654296875
+        },
+        {
+            "name": "Right House Tail 2",
+            "sourceLeft": 2000.0,
+            "sourceRight": 2172.0,
+            "left": 763.295654296875,
+            "right": 768.1116333007813
+        }
+    ]
+}

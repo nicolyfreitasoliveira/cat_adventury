@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: b984649f52a660f46ad7f49f1949f628
+  - enabled: 1
+    path: Assets/Scenes/Sandbox/Sandbox.unity
+    guid: a6062053aa6aa5f4dbe270b035c2c180
+  - enabled: 1
+    path: Assets/Scenes/Campaign/Level01_Neighborhood.unity
+    guid: 01262244ed9e3cf4fa59446a2632837d
+  - enabled: 1
+    path: Assets/Scenes/Campaign/Level02_Park.unity
+    guid: b546c646eecc1054ab66be5c631b471c
+  - enabled: 1
+    path: Assets/Scenes/Campaign/Level03_Forest.unity
+    guid: 5c02ed530c441644dad74ba7ab2fce1a
+  m_configObjects: {}

@@ -1,0 +1,5073 @@
+{
+    "pixelScale": 0.027123531326651574,
+    "exit": 790.0,
+    "ground": 1.3019294738769532,
+    "crosswalkLeft": 14.104236602783204,
+    "crosswalkRight": 20.88511848449707,
+    "platforms": [
+        {
+            "name": "Platform Homeward Starting Alley / Trash bag 5",
+            "kind": "Trash bag",
+            "sourceLeft": 5.0,
+            "sourceRight": 54.0,
+            "sourceTop": 486.0,
+            "left": -3.390439748764038,
+            "right": -2.061386823654175,
+            "top": 2.549612045288086
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Green bin 78",
+            "kind": "Green bin",
+            "sourceLeft": 78.0,
+            "sourceRight": 124.0,
+            "sourceTop": 441.0,
+            "left": -1.4104220867156983,
+            "right": -0.1627396047115326,
+            "top": 3.7701709270477297
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Green bin 158",
+            "kind": "Green bin",
+            "sourceLeft": 158.0,
+            "sourceRight": 202.0,
+            "sourceTop": 423.0,
+            "left": 0.75946044921875,
+            "right": 1.9528958797454835,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Lower wooden crate 67",
+            "kind": "Lower wooden crate",
+            "sourceLeft": 67.0,
+            "sourceRight": 107.0,
+            "sourceTop": 482.0,
+            "left": -1.7087808847427369,
+            "right": -0.6238396167755127,
+            "top": 2.6581060886383058
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Lower wooden crate 178",
+            "kind": "Lower wooden crate",
+            "sourceLeft": 178.0,
+            "sourceRight": 232.0,
+            "sourceTop": 477.0,
+            "left": 1.3019311428070069,
+            "right": 2.766601800918579,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Upper wooden crate 193",
+            "kind": "Upper wooden crate",
+            "sourceLeft": 193.0,
+            "sourceRight": 232.0,
+            "sourceTop": 439.0,
+            "left": 1.7087841033935547,
+            "right": 2.766601800918579,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Trash bag 266",
+            "kind": "Trash bag",
+            "sourceLeft": 266.0,
+            "sourceRight": 309.0,
+            "sourceTop": 483.0,
+            "left": 3.6888017654418947,
+            "right": 4.855113506317139,
+            "top": 2.6309826374053957
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Green bin 311",
+            "kind": "Green bin",
+            "sourceLeft": 311.0,
+            "sourceRight": 383.0,
+            "sourceTop": 435.0,
+            "left": 4.909360885620117,
+            "right": 6.862255096435547,
+            "top": 3.9329121112823488
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Trash bag 382",
+            "kind": "Trash bag",
+            "sourceLeft": 382.0,
+            "sourceRight": 421.0,
+            "sourceTop": 481.0,
+            "left": 6.835131645202637,
+            "right": 7.892949104309082,
+            "top": 2.685229539871216
+        },
+        {
+            "name": "Platform Homeward Starting Alley / Wall cap 571",
+            "kind": "Wall cap",
+            "sourceLeft": 571.0,
+            "sourceRight": 603.0,
+            "sourceTop": 426.0,
+            "left": 11.961479187011719,
+            "right": 12.829431533813477,
+            "top": 4.177023887634277
+        },
+        {
+            "name": "Platform Homeward Pedestrian Crossing / Wall cap 798",
+            "kind": "Wall cap",
+            "sourceLeft": 798.0,
+            "sourceRight": 830.0,
+            "sourceTop": 423.0,
+            "left": 18.118520736694337,
+            "right": 18.986473083496095,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Pedestrian Crossing / Fence 833",
+            "kind": "Fence",
+            "sourceLeft": 833.0,
+            "sourceRight": 900.0,
+            "sourceTop": 446.0,
+            "left": 19.06784439086914,
+            "right": 20.885120391845704,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 00 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 20.885120391845704,
+            "right": 21.888690948486329,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 00 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 23.000755310058595,
+            "right": 23.977203369140626,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 00 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 24.11281967163086,
+            "right": 26.52681541442871,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 00 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 26.608184814453126,
+            "right": 29.022180557250978,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 00 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 29.10354995727539,
+            "right": 29.835886001586915,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 01 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 30.296985626220704,
+            "right": 31.192062377929689,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 01 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 31.273433685302736,
+            "right": 33.904415130615237,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 01 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 34.012908935546878,
+            "right": 35.8573112487793,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 01 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 36.80663299560547,
+            "right": 37.43047332763672,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 02 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 37.89157485961914,
+            "right": 38.786651611328128,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 02 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 38.868019104003909,
+            "right": 41.49900436401367,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 02 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 41.60749816894531,
+            "right": 43.45189666748047,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 02 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 44.401222229003909,
+            "right": 45.025062561035159,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 03 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 45.025062561035159,
+            "right": 46.02863311767578,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 03 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 47.14069747924805,
+            "right": 48.11714553833008,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 03 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 48.25276184082031,
+            "right": 50.66675567626953,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 03 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 50.74812698364258,
+            "right": 53.1621208190918,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 03 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 53.243492126464847,
+            "right": 53.975826263427737,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 04 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 54.43693161010742,
+            "right": 55.332008361816409,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 04 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 55.41337585449219,
+            "right": 58.04436111450195,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 04 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 58.152854919433597,
+            "right": 59.99725341796875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 04 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 60.94657897949219,
+            "right": 61.57041931152344,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 05 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 61.57041931152344,
+            "right": 62.57398986816406,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 05 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 63.68605422973633,
+            "right": 64.6624984741211,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 05 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 64.7981185913086,
+            "right": 67.21211242675781,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 05 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 67.29348754882813,
+            "right": 69.70748138427735,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 05 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 69.78884887695313,
+            "right": 70.52118682861328,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 06 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 70.52118682861328,
+            "right": 71.5247573852539,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 06 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 72.63682556152344,
+            "right": 73.61326599121094,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 06 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 73.74888610839844,
+            "right": 76.16287994384766,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 06 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 76.24425506591797,
+            "right": 78.65824890136719,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 06 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 78.73961639404297,
+            "right": 79.47195434570313,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 07 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 79.93305206298828,
+            "right": 80.82813262939453,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 07 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 80.90950012207031,
+            "right": 83.54048156738281,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 07 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 83.64897918701172,
+            "right": 85.49337768554688,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 07 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 86.44270324707031,
+            "right": 87.06654357910156,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 08 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 87.06654357910156,
+            "right": 88.07011413574219,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 08 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 89.18218231201172,
+            "right": 90.15862274169922,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 08 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 90.29424285888672,
+            "right": 92.70823669433594,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 08 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 92.78961181640625,
+            "right": 95.20360565185547,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 08 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 95.28497314453125,
+            "right": 96.0173110961914,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 09 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 96.47840881347656,
+            "right": 97.37348937988281,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 09 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 97.4548568725586,
+            "right": 100.0858383178711,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 09 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 100.1943359375,
+            "right": 102.03873443603516,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 09 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 102.9880599975586,
+            "right": 103.61190032958985,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 10 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 104.072998046875,
+            "right": 104.96807861328125,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 10 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 105.04944610595703,
+            "right": 107.68042755126953,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 10 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 107.78892517089844,
+            "right": 109.6333236694336,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 10 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 110.58264923095703,
+            "right": 111.20648956298828,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 11 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 111.20648956298828,
+            "right": 112.2100601196289,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 11 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 113.32212829589844,
+            "right": 114.29856872558594,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 11 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 114.43418884277344,
+            "right": 116.84818267822266,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 11 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 116.92955780029297,
+            "right": 119.34355163574219,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 11 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 119.42491912841797,
+            "right": 120.15725708007813,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 12 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 120.61835479736328,
+            "right": 121.51343536376953,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 12 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 121.59480285644531,
+            "right": 124.22578430175781,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 12 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 124.33428192138672,
+            "right": 126.17868041992188,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 12 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 127.12800598144531,
+            "right": 127.75184631347656,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 13 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 127.75184631347656,
+            "right": 128.7554168701172,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 13 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 129.8674774169922,
+            "right": 130.84393310546876,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 13 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 130.97955322265626,
+            "right": 133.39353942871095,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 13 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 133.47491455078126,
+            "right": 135.88890075683595,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 13 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 135.97027587890626,
+            "right": 136.70260620117188,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 14 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 136.70260620117188,
+            "right": 137.7061767578125,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 14 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 138.8182373046875,
+            "right": 139.79469299316407,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 14 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 139.93031311035157,
+            "right": 142.34429931640626,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 14 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 142.42567443847657,
+            "right": 144.83966064453126,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 14 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 144.92103576660157,
+            "right": 145.6533660888672,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 15 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 146.11447143554688,
+            "right": 147.00953674316407,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 15 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 147.09091186523438,
+            "right": 149.72189331054688,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 15 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 149.83038330078126,
+            "right": 151.67478942871095,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 15 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 152.62411499023438,
+            "right": 153.24795532226563,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 16 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 153.24795532226563,
+            "right": 154.25152587890626,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 16 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 155.36358642578126,
+            "right": 156.3400421142578,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 16 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 156.4756622314453,
+            "right": 158.8896484375,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 16 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 158.9710235595703,
+            "right": 161.385009765625,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 16 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 161.4663848876953,
+            "right": 162.19871520996095,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 17 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 162.65982055664063,
+            "right": 163.5548858642578,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 17 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 163.63626098632813,
+            "right": 166.26724243164063,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 17 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 166.375732421875,
+            "right": 168.2201385498047,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 17 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 169.16946411132813,
+            "right": 169.79330444335938,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 18 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 170.25440979003907,
+            "right": 171.14947509765626,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 18 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 171.23085021972657,
+            "right": 173.86183166503907,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 18 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 173.97032165527345,
+            "right": 175.81472778320313,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 18 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 176.76405334472657,
+            "right": 177.3878936767578,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 19 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 177.3878936767578,
+            "right": 178.39146423339845,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 19 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 179.50352478027345,
+            "right": 180.47998046875,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 19 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 180.6156005859375,
+            "right": 183.0295867919922,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 19 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 183.1109619140625,
+            "right": 185.5249481201172,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 19 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 185.6063232421875,
+            "right": 186.33865356445313,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 20 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 186.7997589111328,
+            "right": 187.69482421875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 20 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 187.7761993408203,
+            "right": 190.4071807861328,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 20 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 190.5156707763672,
+            "right": 192.36007690429688,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 20 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 193.3094024658203,
+            "right": 193.93324279785157,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 21 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 193.93324279785157,
+            "right": 194.9368133544922,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 21 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 196.0488739013672,
+            "right": 197.02532958984376,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 21 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 197.16094970703126,
+            "right": 199.57493591308595,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 21 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 199.65631103515626,
+            "right": 202.07029724121095,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 21 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 202.15167236328126,
+            "right": 202.88400268554688,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 22 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 202.88400268554688,
+            "right": 203.8875732421875,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 22 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 204.9996337890625,
+            "right": 205.97608947753907,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 22 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 206.11170959472657,
+            "right": 208.52569580078126,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 22 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 208.60707092285157,
+            "right": 211.02105712890626,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 22 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 211.10243225097657,
+            "right": 211.8347625732422,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 23 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 212.29586791992188,
+            "right": 213.19093322753907,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 23 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 213.27230834960938,
+            "right": 215.90328979492188,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 23 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 216.01177978515626,
+            "right": 217.85618591308595,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 23 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 218.80551147460938,
+            "right": 219.42935180664063,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 24 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 219.42935180664063,
+            "right": 220.43292236328126,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 24 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 221.54498291015626,
+            "right": 222.5214385986328,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 24 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 222.6570587158203,
+            "right": 225.071044921875,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 24 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 225.1524200439453,
+            "right": 227.56640625,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 24 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 227.6477813720703,
+            "right": 228.38011169433595,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 25 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 228.84121704101563,
+            "right": 229.7362823486328,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 25 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 229.81765747070313,
+            "right": 232.44863891601563,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 25 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 232.55712890625,
+            "right": 234.4015350341797,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 25 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 235.35086059570313,
+            "right": 235.97470092773438,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 26 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 236.43580627441407,
+            "right": 237.33087158203126,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 26 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 237.41224670410157,
+            "right": 240.04322814941407,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 26 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 240.15171813964845,
+            "right": 241.99612426757813,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 26 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 242.94544982910157,
+            "right": 243.5692901611328,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 27 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 243.5692901611328,
+            "right": 244.57286071777345,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 27 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 245.68492126464845,
+            "right": 246.661376953125,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 27 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 246.7969970703125,
+            "right": 249.2109832763672,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 27 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 249.2923583984375,
+            "right": 251.7063446044922,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 27 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 251.7877197265625,
+            "right": 252.52005004882813,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 28 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 252.9811553955078,
+            "right": 253.876220703125,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 28 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 253.9575958251953,
+            "right": 256.5885925292969,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 28 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 256.69708251953127,
+            "right": 258.5414733886719,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 28 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 259.49078369140627,
+            "right": 260.1146240234375,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 29 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 260.1146240234375,
+            "right": 261.1181945800781,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 29 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 262.2302551269531,
+            "right": 263.2066955566406,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 29 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 263.3423156738281,
+            "right": 265.7563171386719,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 29 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 265.8376770019531,
+            "right": 268.2516784667969,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 29 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 268.33306884765627,
+            "right": 269.0653991699219,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 30 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 269.0653991699219,
+            "right": 270.0689697265625,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 30 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 271.1810302734375,
+            "right": 272.157470703125,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 30 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 272.2930908203125,
+            "right": 274.70709228515627,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 30 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 274.7884521484375,
+            "right": 277.20245361328127,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 30 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 277.2838439941406,
+            "right": 278.01617431640627,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 31 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 278.4772644042969,
+            "right": 279.3723449707031,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 31 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 279.4537353515625,
+            "right": 282.084716796875,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 31 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 282.1932067871094,
+            "right": 284.03759765625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 31 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 284.9869079589844,
+            "right": 285.6107482910156,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 32 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 285.6107482910156,
+            "right": 286.61431884765627,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 32 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 287.72637939453127,
+            "right": 288.70281982421877,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 32 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 288.83843994140627,
+            "right": 291.25244140625,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 32 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 291.33380126953127,
+            "right": 293.747802734375,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 32 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 293.8291931152344,
+            "right": 294.5615234375,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 33 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 295.0226135253906,
+            "right": 295.9176940917969,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 33 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 295.99908447265627,
+            "right": 298.63006591796877,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 33 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 298.7385559082031,
+            "right": 300.58294677734377,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 33 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 301.5322570800781,
+            "right": 302.1560974121094,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 34 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 302.6171875,
+            "right": 303.51226806640627,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 34 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 303.5936584472656,
+            "right": 306.2246398925781,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 34 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 306.3331298828125,
+            "right": 308.1775207519531,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 34 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 309.1268310546875,
+            "right": 309.75067138671877,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 35 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 309.75067138671877,
+            "right": 310.7542419433594,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 35 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 311.8663024902344,
+            "right": 312.8427429199219,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 35 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 312.9783630371094,
+            "right": 315.3923645019531,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 35 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 315.4737243652344,
+            "right": 317.8877258300781,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 35 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 317.9691162109375,
+            "right": 318.7014465332031,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 36 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 319.16253662109377,
+            "right": 320.0576171875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 36 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 320.1390075683594,
+            "right": 322.7699890136719,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 36 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 322.87847900390627,
+            "right": 324.7228698730469,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 36 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 325.67218017578127,
+            "right": 326.2960205078125,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 37 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 326.2960205078125,
+            "right": 327.2995910644531,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 37 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 328.4116516113281,
+            "right": 329.3880920410156,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 37 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 329.5237121582031,
+            "right": 331.9377136230469,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 37 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 332.0190734863281,
+            "right": 334.4330749511719,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 37 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 334.51446533203127,
+            "right": 335.2467956542969,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 38 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 335.2467956542969,
+            "right": 336.2503662109375,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 38 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 337.3624267578125,
+            "right": 338.3388671875,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 38 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 338.4744873046875,
+            "right": 340.88848876953127,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 38 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 340.9698486328125,
+            "right": 343.38385009765627,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 38 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 343.4652404785156,
+            "right": 344.19757080078127,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 39 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 344.6586608886719,
+            "right": 345.5537414550781,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 39 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 345.6351318359375,
+            "right": 348.26611328125,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 39 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 348.3746032714844,
+            "right": 350.218994140625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 39 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 351.1683044433594,
+            "right": 351.7921447753906,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 40 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 351.7921447753906,
+            "right": 352.79571533203127,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 40 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 353.90777587890627,
+            "right": 354.88421630859377,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 40 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 355.01983642578127,
+            "right": 357.433837890625,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 40 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 357.51519775390627,
+            "right": 359.92919921875,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 40 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 360.0105895996094,
+            "right": 360.742919921875,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 41 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 361.2040100097656,
+            "right": 362.0990905761719,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 41 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 362.18048095703127,
+            "right": 364.81146240234377,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 41 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 364.9199523925781,
+            "right": 366.76434326171877,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 41 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 367.7136535644531,
+            "right": 368.3374938964844,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 42 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 368.798583984375,
+            "right": 369.69366455078127,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 42 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 369.7750549316406,
+            "right": 372.4060363769531,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 42 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 372.5145263671875,
+            "right": 374.3589172363281,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 42 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 375.3082275390625,
+            "right": 375.93206787109377,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 43 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 375.93206787109377,
+            "right": 376.9356384277344,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 43 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 378.0476989746094,
+            "right": 379.0241394042969,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 43 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 379.1597595214844,
+            "right": 381.5737609863281,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 43 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 381.6551208496094,
+            "right": 384.0691223144531,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 43 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 384.1505126953125,
+            "right": 384.8828430175781,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 44 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 385.34393310546877,
+            "right": 386.239013671875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 44 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 386.3204040527344,
+            "right": 388.9513854980469,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 44 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 389.05987548828127,
+            "right": 390.9042663574219,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 44 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 391.85357666015627,
+            "right": 392.4774169921875,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 45 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 392.4774169921875,
+            "right": 393.4809875488281,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 45 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 394.5930480957031,
+            "right": 395.5694885253906,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 45 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 395.7051086425781,
+            "right": 398.1191101074219,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 45 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 398.2004699707031,
+            "right": 400.6144714355469,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 45 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 400.69586181640627,
+            "right": 401.4281921386719,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 46 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 401.4281921386719,
+            "right": 402.4317626953125,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 46 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 403.5438232421875,
+            "right": 404.520263671875,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 46 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 404.6558837890625,
+            "right": 407.06988525390627,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 46 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 407.1512451171875,
+            "right": 409.56524658203127,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 46 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 409.6466369628906,
+            "right": 410.37896728515627,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 47 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 410.8400573730469,
+            "right": 411.7351379394531,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 47 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 411.8165283203125,
+            "right": 414.447509765625,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 47 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 414.5559997558594,
+            "right": 416.400390625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 47 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 417.3497009277344,
+            "right": 417.9735412597656,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 48 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 417.9735412597656,
+            "right": 418.97711181640627,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 48 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 420.08917236328127,
+            "right": 421.06561279296877,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 48 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 421.20123291015627,
+            "right": 423.615234375,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 48 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 423.69659423828127,
+            "right": 426.110595703125,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 48 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 426.1919860839844,
+            "right": 426.92431640625,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 49 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 427.3854064941406,
+            "right": 428.2804870605469,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 49 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 428.36187744140627,
+            "right": 430.99285888671877,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 49 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 431.1013488769531,
+            "right": 432.94573974609377,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 49 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 433.8950500488281,
+            "right": 434.5188903808594,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 50 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 434.97998046875,
+            "right": 435.87506103515627,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 50 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 435.9564514160156,
+            "right": 438.5874328613281,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 50 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 438.6959228515625,
+            "right": 440.5403137207031,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 50 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 441.4896240234375,
+            "right": 442.11346435546877,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 51 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 442.11346435546877,
+            "right": 443.1170349121094,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 51 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 444.2290954589844,
+            "right": 445.2055358886719,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 51 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 445.3411560058594,
+            "right": 447.7551574707031,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 51 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 447.8365173339844,
+            "right": 450.2505187988281,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 51 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 450.3319091796875,
+            "right": 451.0642395019531,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 52 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 451.52532958984377,
+            "right": 452.42041015625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 52 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 452.5018005371094,
+            "right": 455.1327819824219,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 52 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 455.24127197265627,
+            "right": 457.0856628417969,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 52 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 458.03497314453127,
+            "right": 458.6588134765625,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 53 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 458.6588134765625,
+            "right": 459.6623840332031,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 53 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 460.7744445800781,
+            "right": 461.7508850097656,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 53 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 461.8865051269531,
+            "right": 464.3005065917969,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 53 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 464.3818664550781,
+            "right": 466.7958679199219,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 53 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 466.87725830078127,
+            "right": 467.6095886230469,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 54 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 467.6095886230469,
+            "right": 468.6131591796875,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 54 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 469.7252197265625,
+            "right": 470.70166015625,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 54 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 470.8372802734375,
+            "right": 473.25128173828127,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 54 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 473.3326416015625,
+            "right": 475.74664306640627,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 54 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 475.8280334472656,
+            "right": 476.56036376953127,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 55 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 477.0214538574219,
+            "right": 477.9165344238281,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 55 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 477.9979248046875,
+            "right": 480.62890625,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 55 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 480.7373962402344,
+            "right": 482.581787109375,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 55 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 483.5310974121094,
+            "right": 484.1549377441406,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 56 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 484.1549377441406,
+            "right": 485.15850830078127,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 56 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 486.27056884765627,
+            "right": 487.24700927734377,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 56 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 487.38262939453127,
+            "right": 489.796630859375,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 56 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 489.87799072265627,
+            "right": 492.2919921875,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 56 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 492.3733825683594,
+            "right": 493.105712890625,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 57 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 493.5668029785156,
+            "right": 494.4618835449219,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 57 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 494.54327392578127,
+            "right": 497.17425537109377,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 57 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 497.2827453613281,
+            "right": 499.12713623046877,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 57 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 500.0764465332031,
+            "right": 500.7002868652344,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 58 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 501.161376953125,
+            "right": 502.05645751953127,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 58 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 502.1378479003906,
+            "right": 504.7688293457031,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 58 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 504.8773193359375,
+            "right": 506.7217102050781,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 58 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 507.6710205078125,
+            "right": 508.29486083984377,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 59 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 508.29486083984377,
+            "right": 509.2984313964844,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 59 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 510.4104919433594,
+            "right": 511.3869323730469,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 59 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 511.5225524902344,
+            "right": 513.9365844726563,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 59 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 514.0179443359375,
+            "right": 516.4319458007813,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 59 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 516.5133056640625,
+            "right": 517.24560546875,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 60 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 517.7067260742188,
+            "right": 518.601806640625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 60 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 518.6831665039063,
+            "right": 521.3141479492188,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 60 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 521.422607421875,
+            "right": 523.2670288085938,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 60 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 524.2163696289063,
+            "right": 524.8402099609375,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 61 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 524.8402099609375,
+            "right": 525.8438110351563,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 61 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 526.9558715820313,
+            "right": 527.9323120117188,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 61 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 528.0679321289063,
+            "right": 530.48193359375,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 61 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 530.5632934570313,
+            "right": 532.977294921875,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 61 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 533.0586547851563,
+            "right": 533.7909545898438,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 62 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 533.7909545898438,
+            "right": 534.7945556640625,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 62 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 535.9066162109375,
+            "right": 536.883056640625,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 62 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 537.0186767578125,
+            "right": 539.4326782226563,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 62 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 539.5140380859375,
+            "right": 541.9280395507813,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 62 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 542.0093994140625,
+            "right": 542.74169921875,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 63 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 543.2028198242188,
+            "right": 544.097900390625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 63 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 544.1792602539063,
+            "right": 546.8102416992188,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 63 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 546.918701171875,
+            "right": 548.7631225585938,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 63 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 549.7124633789063,
+            "right": 550.3363037109375,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 64 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 550.3363037109375,
+            "right": 551.3399047851563,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 64 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 552.4519653320313,
+            "right": 553.4284057617188,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 64 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 553.5640258789063,
+            "right": 555.97802734375,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 64 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 556.0593872070313,
+            "right": 558.473388671875,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 64 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 558.5547485351563,
+            "right": 559.2870483398438,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 65 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 559.7481689453125,
+            "right": 560.6432495117188,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 65 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 560.724609375,
+            "right": 563.3555908203125,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 65 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 563.4640502929688,
+            "right": 565.3084716796875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 65 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 566.2578125,
+            "right": 566.8816528320313,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 66 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 567.3427734375,
+            "right": 568.2378540039063,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 66 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 568.3192138671875,
+            "right": 570.9501953125,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 66 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 571.0586547851563,
+            "right": 572.903076171875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 66 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 573.8524169921875,
+            "right": 574.4762573242188,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 67 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 574.4762573242188,
+            "right": 575.4798583984375,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 67 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 576.5919189453125,
+            "right": 577.568359375,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 67 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 577.7039794921875,
+            "right": 580.1179809570313,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 67 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 580.1993408203125,
+            "right": 582.6133422851563,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 67 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 582.6947021484375,
+            "right": 583.427001953125,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 68 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 583.8881225585938,
+            "right": 584.783203125,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 68 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 584.8645629882813,
+            "right": 587.4955444335938,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 68 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 587.60400390625,
+            "right": 589.4484252929688,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 68 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 590.3977661132813,
+            "right": 591.0216064453125,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 69 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 591.0216064453125,
+            "right": 592.0252075195313,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 69 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 593.1372680664063,
+            "right": 594.1137084960938,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 69 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 594.2493286132813,
+            "right": 596.663330078125,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 69 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 596.7446899414063,
+            "right": 599.15869140625,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 69 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 599.2400512695313,
+            "right": 599.9723510742188,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 70 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 599.9723510742188,
+            "right": 600.9759521484375,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 70 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 602.0880126953125,
+            "right": 603.064453125,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 70 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 603.2000732421875,
+            "right": 605.6140747070313,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 70 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 605.6954345703125,
+            "right": 608.1094360351563,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 70 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 608.1907958984375,
+            "right": 608.923095703125,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 71 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 609.3842163085938,
+            "right": 610.279296875,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 71 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 610.3606567382813,
+            "right": 612.9916381835938,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 71 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 613.10009765625,
+            "right": 614.9445190429688,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 71 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 615.8938598632813,
+            "right": 616.5177001953125,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 72 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 616.5177001953125,
+            "right": 617.5213012695313,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 72 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 618.6333618164063,
+            "right": 619.6098022460938,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 72 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 619.7454223632813,
+            "right": 622.159423828125,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 72 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 622.2407836914063,
+            "right": 624.65478515625,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 72 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 624.7361450195313,
+            "right": 625.4684448242188,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 73 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 625.9295654296875,
+            "right": 626.8246459960938,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 73 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 626.906005859375,
+            "right": 629.5369873046875,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 73 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 629.6454467773438,
+            "right": 631.4898681640625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 73 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 632.439208984375,
+            "right": 633.0630493164063,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 74 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 633.524169921875,
+            "right": 634.4192504882813,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 74 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 634.5006103515625,
+            "right": 637.131591796875,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 74 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 637.2400512695313,
+            "right": 639.08447265625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 74 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 640.0338134765625,
+            "right": 640.6576538085938,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 75 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 640.6576538085938,
+            "right": 641.6612548828125,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 75 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 642.7733154296875,
+            "right": 643.749755859375,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 75 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 643.8853759765625,
+            "right": 646.2993774414063,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 75 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 646.3807373046875,
+            "right": 648.7947387695313,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 75 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 648.8760986328125,
+            "right": 649.6083984375,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 76 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 650.0695190429688,
+            "right": 650.964599609375,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 76 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 651.0459594726563,
+            "right": 653.6769409179688,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 76 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 653.785400390625,
+            "right": 655.6298217773438,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 76 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 656.5791625976563,
+            "right": 657.2030029296875,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 77 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 657.2030029296875,
+            "right": 658.2066040039063,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 77 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 659.3186645507813,
+            "right": 660.2951049804688,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 77 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 660.4307250976563,
+            "right": 662.8447265625,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 77 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 662.9260864257813,
+            "right": 665.340087890625,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 77 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 665.4214477539063,
+            "right": 666.1537475585938,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 78 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 666.1537475585938,
+            "right": 667.1573486328125,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 78 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 668.2694091796875,
+            "right": 669.245849609375,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 78 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 669.3814697265625,
+            "right": 671.7954711914063,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 78 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 671.8768310546875,
+            "right": 674.2908325195313,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 78 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 674.3721923828125,
+            "right": 675.1044921875,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 79 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 675.5656127929688,
+            "right": 676.460693359375,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 79 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 676.5420532226563,
+            "right": 679.1730346679688,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 79 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 679.281494140625,
+            "right": 681.1259155273438,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 79 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 682.0752563476563,
+            "right": 682.6990966796875,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 80 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 682.6990966796875,
+            "right": 683.7026977539063,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 80 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 684.8147583007813,
+            "right": 685.7911987304688,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 80 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 685.9268188476563,
+            "right": 688.3408203125,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 80 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 688.4221801757813,
+            "right": 690.836181640625,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 80 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 690.9175415039063,
+            "right": 691.6498413085938,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 81 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 692.1109619140625,
+            "right": 693.0060424804688,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 81 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 693.08740234375,
+            "right": 695.7183837890625,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 81 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 695.8268432617188,
+            "right": 697.6712646484375,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 81 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 698.62060546875,
+            "right": 699.2444458007813,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 82 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 699.70556640625,
+            "right": 700.6006469726563,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 82 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 700.6820068359375,
+            "right": 703.31298828125,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 82 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 703.4214477539063,
+            "right": 705.265869140625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 82 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 706.2152099609375,
+            "right": 706.8390502929688,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 83 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 706.8390502929688,
+            "right": 707.8426513671875,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 83 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 708.9547119140625,
+            "right": 709.93115234375,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 83 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 710.0667724609375,
+            "right": 712.4807739257813,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 83 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 712.5621337890625,
+            "right": 714.9761352539063,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 83 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 715.0574951171875,
+            "right": 715.789794921875,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 84 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 716.2509155273438,
+            "right": 717.14599609375,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 84 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 717.2273559570313,
+            "right": 719.8583374023438,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 84 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 719.966796875,
+            "right": 721.8112182617188,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 84 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 722.7605590820313,
+            "right": 723.3843994140625,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 85 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 723.3843994140625,
+            "right": 724.3880004882813,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 85 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 725.5000610351563,
+            "right": 726.4765014648438,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 85 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 726.6121215820313,
+            "right": 729.026123046875,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 85 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 729.1074829101563,
+            "right": 731.521484375,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 85 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 731.6028442382813,
+            "right": 732.3351440429688,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 86 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 732.3351440429688,
+            "right": 733.3387451171875,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 86 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 734.4508056640625,
+            "right": 735.42724609375,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 86 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 735.5628662109375,
+            "right": 737.9768676757813,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 86 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 738.0582275390625,
+            "right": 740.4722290039063,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 86 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 740.5535888671875,
+            "right": 741.285888671875,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 87 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 741.7470092773438,
+            "right": 742.64208984375,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 87 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 742.7234497070313,
+            "right": 745.3544311523438,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 87 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 745.462890625,
+            "right": 747.3073120117188,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 87 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 748.2566528320313,
+            "right": 748.8804931640625,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 88 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 748.8804931640625,
+            "right": 749.8840942382813,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 88 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 750.9961547851563,
+            "right": 751.9725952148438,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 88 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 752.1082153320313,
+            "right": 754.522216796875,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 88 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 754.6035766601563,
+            "right": 757.017578125,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 88 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 757.0989379882813,
+            "right": 757.8312377929688,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Homeward Block 89 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 758.2923583984375,
+            "right": 759.1874389648438,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 89 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 759.268798828125,
+            "right": 761.8997802734375,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 89 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 762.0082397460938,
+            "right": 763.8526611328125,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 89 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 764.802001953125,
+            "right": 765.4258422851563,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 90 / Blue car trunk 1247",
+            "kind": "Blue car trunk",
+            "sourceLeft": 1247.0,
+            "sourceRight": 1280.0,
+            "sourceTop": 477.0,
+            "left": 765.886962890625,
+            "right": 766.7820434570313,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 90 / Blue car roof 1283",
+            "kind": "Blue car roof",
+            "sourceLeft": 1283.0,
+            "sourceRight": 1380.0,
+            "sourceTop": 419.0,
+            "left": 766.8634033203125,
+            "right": 769.494384765625,
+            "top": 4.366888523101807
+        },
+        {
+            "name": "Platform Homeward Homeward Block 90 / Blue car hood 1384",
+            "kind": "Blue car hood",
+            "sourceLeft": 1384.0,
+            "sourceRight": 1452.0,
+            "sourceTop": 477.0,
+            "left": 769.6028442382813,
+            "right": 771.447265625,
+            "top": 2.7937238216400148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 90 / Wall cap 1487",
+            "kind": "Wall cap",
+            "sourceLeft": 1487.0,
+            "sourceRight": 1510.0,
+            "sourceTop": 439.0,
+            "left": 772.3966064453125,
+            "right": 773.0204467773438,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Homeward Block 91 / Fence 900",
+            "kind": "Fence",
+            "sourceLeft": 900.0,
+            "sourceRight": 937.0,
+            "sourceTop": 446.0,
+            "left": 773.0204467773438,
+            "right": 774.0240478515625,
+            "top": 3.6345531940460207
+        },
+        {
+            "name": "Platform Homeward Homeward Block 91 / Red car trunk 978",
+            "kind": "Red car trunk",
+            "sourceLeft": 978.0,
+            "sourceRight": 1014.0,
+            "sourceTop": 476.0,
+            "left": 775.1361083984375,
+            "right": 776.112548828125,
+            "top": 2.820847272872925
+        },
+        {
+            "name": "Platform Homeward Homeward Block 91 / Red car roof 1019",
+            "kind": "Red car roof",
+            "sourceLeft": 1019.0,
+            "sourceRight": 1108.0,
+            "sourceTop": 410.0,
+            "left": 776.2481689453125,
+            "right": 778.6621704101563,
+            "top": 4.6110005378723148
+        },
+        {
+            "name": "Platform Homeward Homeward Block 91 / Red car hood 1111",
+            "kind": "Red car hood",
+            "sourceLeft": 1111.0,
+            "sourceRight": 1200.0,
+            "sourceTop": 473.0,
+            "left": 778.7435302734375,
+            "right": 781.1575317382813,
+            "top": 2.9022178649902345
+        },
+        {
+            "name": "Platform Homeward Homeward Block 91 / Wall cap 1203",
+            "kind": "Wall cap",
+            "sourceLeft": 1203.0,
+            "sourceRight": 1230.0,
+            "sourceTop": 423.0,
+            "left": 781.2388916015625,
+            "right": 781.97119140625,
+            "top": 4.258394241333008
+        },
+        {
+            "name": "Platform Homeward Cat Home End / Wall cap 1510",
+            "kind": "Wall cap",
+            "sourceLeft": 1510.0,
+            "sourceRight": 1541.0,
+            "sourceTop": 439.0,
+            "left": 781.97119140625,
+            "right": 782.81201171875,
+            "top": 3.82441782951355
+        },
+        {
+            "name": "Platform Homeward Cat Home End / Mailbox 1643",
+            "kind": "Mailbox",
+            "sourceLeft": 1643.0,
+            "sourceRight": 1693.0,
+            "sourceTop": 436.0,
+            "left": 785.57861328125,
+            "right": 786.934814453125,
+            "top": 3.9057884216308595
+        },
+        {
+            "name": "Platform Homeward Cat Home End / Wall cap 1709",
+            "kind": "Wall cap",
+            "sourceLeft": 1709.0,
+            "sourceRight": 1749.0,
+            "sourceTop": 443.0,
+            "left": 787.3687744140625,
+            "right": 788.4537353515625,
+            "top": 3.71592378616333
+        },
+        {
+            "name": "Platform Homeward Cat Home End / Home fence 1754",
+            "kind": "Home fence",
+            "sourceLeft": 1754.0,
+            "sourceRight": 1851.0,
+            "sourceTop": 449.0,
+            "left": 788.58935546875,
+            "right": 791.2203369140625,
+            "top": 3.553182601928711
+        },
+        {
+            "name": "Platform Homeward Cat Home End / Wall cap 1866",
+            "kind": "Wall cap",
+            "sourceLeft": 1866.0,
+            "sourceRight": 1905.0,
+            "sourceTop": 443.0,
+            "left": 791.627197265625,
+            "right": 792.6849975585938,
+            "top": 3.71592378616333
+        },
+        {
+            "name": "Platform Homeward Cat Home End / Fence 1990",
+            "kind": "Fence",
+            "sourceLeft": 1990.0,
+            "sourceRight": 2172.0,
+            "sourceTop": 450.0,
+            "left": 794.990478515625,
+            "right": 799.9269409179688,
+            "top": 3.526059150695801
+        }
+    ],
+    "segments": [
+        {
+            "name": "Left Wall Padding 0",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -15.677401542663575,
+            "right": -14.158483505249024
+        },
+        {
+            "name": "Left Wall Padding 1",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -14.158483505249024,
+            "right": -12.639565467834473
+        },
+        {
+            "name": "Left Wall Padding 2",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -12.639565467834473,
+            "right": -11.120647430419922
+        },
+        {
+            "name": "Left Wall Padding 3",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -11.120647430419922,
+            "right": -9.601729393005371
+        },
+        {
+            "name": "Left Wall Padding 4",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -9.601729393005371,
+            "right": -8.08281135559082
+        },
+        {
+            "name": "Left Wall Padding 5",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -8.08281135559082,
+            "right": -6.5638933181762699
+        },
+        {
+            "name": "Left Wall Padding 6",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -6.5638933181762699,
+            "right": -5.044975280761719
+        },
+        {
+            "name": "Left Wall Padding 7",
+            "sourceLeft": 0.0,
+            "sourceRight": 56.0,
+            "left": -5.044975280761719,
+            "right": -3.526057481765747
+        },
+        {
+            "name": "Starting Alley",
+            "sourceLeft": 0.0,
+            "sourceRight": 650.0,
+            "left": -3.526057481765747,
+            "right": 14.10423755645752
+        },
+        {
+            "name": "Pedestrian Crossing",
+            "sourceLeft": 650.0,
+            "sourceRight": 900.0,
+            "left": 14.10423755645752,
+            "right": 20.885120391845704
+        },
+        {
+            "name": "Homeward Block 00",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 20.885120391845704,
+            "right": 29.835886001586915
+        },
+        {
+            "name": "Homeward Block 01",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 29.835886001586915,
+            "right": 37.43047332763672
+        },
+        {
+            "name": "Homeward Block 02",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 37.43047332763672,
+            "right": 45.025062561035159
+        },
+        {
+            "name": "Homeward Block 03",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 45.025062561035159,
+            "right": 53.975830078125
+        },
+        {
+            "name": "Homeward Block 04",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 53.975830078125,
+            "right": 61.57041931152344
+        },
+        {
+            "name": "Homeward Block 05",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 61.57041931152344,
+            "right": 70.52118682861328
+        },
+        {
+            "name": "Homeward Block 06",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 70.52118682861328,
+            "right": 79.47195434570313
+        },
+        {
+            "name": "Homeward Block 07",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 79.47195434570313,
+            "right": 87.06654357910156
+        },
+        {
+            "name": "Homeward Block 08",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 87.06654357910156,
+            "right": 96.0173110961914
+        },
+        {
+            "name": "Homeward Block 09",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 96.0173110961914,
+            "right": 103.61190032958985
+        },
+        {
+            "name": "Homeward Block 10",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 103.61190032958985,
+            "right": 111.20648956298828
+        },
+        {
+            "name": "Homeward Block 11",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 111.20648956298828,
+            "right": 120.15725708007813
+        },
+        {
+            "name": "Homeward Block 12",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 120.15725708007813,
+            "right": 127.75184631347656
+        },
+        {
+            "name": "Homeward Block 13",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 127.75184631347656,
+            "right": 136.70260620117188
+        },
+        {
+            "name": "Homeward Block 14",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 136.70260620117188,
+            "right": 145.6533660888672
+        },
+        {
+            "name": "Homeward Block 15",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 145.6533660888672,
+            "right": 153.24795532226563
+        },
+        {
+            "name": "Homeward Block 16",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 153.24795532226563,
+            "right": 162.19871520996095
+        },
+        {
+            "name": "Homeward Block 17",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 162.19871520996095,
+            "right": 169.79330444335938
+        },
+        {
+            "name": "Homeward Block 18",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 169.79330444335938,
+            "right": 177.3878936767578
+        },
+        {
+            "name": "Homeward Block 19",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 177.3878936767578,
+            "right": 186.33865356445313
+        },
+        {
+            "name": "Homeward Block 20",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 186.33865356445313,
+            "right": 193.93324279785157
+        },
+        {
+            "name": "Homeward Block 21",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 193.93324279785157,
+            "right": 202.88400268554688
+        },
+        {
+            "name": "Homeward Block 22",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 202.88400268554688,
+            "right": 211.8347625732422
+        },
+        {
+            "name": "Homeward Block 23",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 211.8347625732422,
+            "right": 219.42935180664063
+        },
+        {
+            "name": "Homeward Block 24",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 219.42935180664063,
+            "right": 228.38011169433595
+        },
+        {
+            "name": "Homeward Block 25",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 228.38011169433595,
+            "right": 235.97470092773438
+        },
+        {
+            "name": "Homeward Block 26",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 235.97470092773438,
+            "right": 243.5692901611328
+        },
+        {
+            "name": "Homeward Block 27",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 243.5692901611328,
+            "right": 252.52005004882813
+        },
+        {
+            "name": "Homeward Block 28",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 252.52005004882813,
+            "right": 260.1146240234375
+        },
+        {
+            "name": "Homeward Block 29",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 260.1146240234375,
+            "right": 269.0653991699219
+        },
+        {
+            "name": "Homeward Block 30",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 269.0653991699219,
+            "right": 278.01617431640627
+        },
+        {
+            "name": "Homeward Block 31",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 278.01617431640627,
+            "right": 285.6107482910156
+        },
+        {
+            "name": "Homeward Block 32",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 285.6107482910156,
+            "right": 294.5615234375
+        },
+        {
+            "name": "Homeward Block 33",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 294.5615234375,
+            "right": 302.1560974121094
+        },
+        {
+            "name": "Homeward Block 34",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 302.1560974121094,
+            "right": 309.75067138671877
+        },
+        {
+            "name": "Homeward Block 35",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 309.75067138671877,
+            "right": 318.7014465332031
+        },
+        {
+            "name": "Homeward Block 36",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 318.7014465332031,
+            "right": 326.2960205078125
+        },
+        {
+            "name": "Homeward Block 37",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 326.2960205078125,
+            "right": 335.2467956542969
+        },
+        {
+            "name": "Homeward Block 38",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 335.2467956542969,
+            "right": 344.19757080078127
+        },
+        {
+            "name": "Homeward Block 39",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 344.19757080078127,
+            "right": 351.7921447753906
+        },
+        {
+            "name": "Homeward Block 40",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 351.7921447753906,
+            "right": 360.742919921875
+        },
+        {
+            "name": "Homeward Block 41",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 360.742919921875,
+            "right": 368.3374938964844
+        },
+        {
+            "name": "Homeward Block 42",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 368.3374938964844,
+            "right": 375.93206787109377
+        },
+        {
+            "name": "Homeward Block 43",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 375.93206787109377,
+            "right": 384.8828430175781
+        },
+        {
+            "name": "Homeward Block 44",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 384.8828430175781,
+            "right": 392.4774169921875
+        },
+        {
+            "name": "Homeward Block 45",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 392.4774169921875,
+            "right": 401.4281921386719
+        },
+        {
+            "name": "Homeward Block 46",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 401.4281921386719,
+            "right": 410.37896728515627
+        },
+        {
+            "name": "Homeward Block 47",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 410.37896728515627,
+            "right": 417.9735412597656
+        },
+        {
+            "name": "Homeward Block 48",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 417.9735412597656,
+            "right": 426.92431640625
+        },
+        {
+            "name": "Homeward Block 49",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 426.92431640625,
+            "right": 434.5188903808594
+        },
+        {
+            "name": "Homeward Block 50",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 434.5188903808594,
+            "right": 442.11346435546877
+        },
+        {
+            "name": "Homeward Block 51",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 442.11346435546877,
+            "right": 451.0642395019531
+        },
+        {
+            "name": "Homeward Block 52",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 451.0642395019531,
+            "right": 458.6588134765625
+        },
+        {
+            "name": "Homeward Block 53",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 458.6588134765625,
+            "right": 467.6095886230469
+        },
+        {
+            "name": "Homeward Block 54",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 467.6095886230469,
+            "right": 476.56036376953127
+        },
+        {
+            "name": "Homeward Block 55",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 476.56036376953127,
+            "right": 484.1549377441406
+        },
+        {
+            "name": "Homeward Block 56",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 484.1549377441406,
+            "right": 493.105712890625
+        },
+        {
+            "name": "Homeward Block 57",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 493.105712890625,
+            "right": 500.7002868652344
+        },
+        {
+            "name": "Homeward Block 58",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 500.7002868652344,
+            "right": 508.29486083984377
+        },
+        {
+            "name": "Homeward Block 59",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 508.29486083984377,
+            "right": 517.24560546875
+        },
+        {
+            "name": "Homeward Block 60",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 517.24560546875,
+            "right": 524.8402099609375
+        },
+        {
+            "name": "Homeward Block 61",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 524.8402099609375,
+            "right": 533.7909545898438
+        },
+        {
+            "name": "Homeward Block 62",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 533.7909545898438,
+            "right": 542.74169921875
+        },
+        {
+            "name": "Homeward Block 63",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 542.74169921875,
+            "right": 550.3363037109375
+        },
+        {
+            "name": "Homeward Block 64",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 550.3363037109375,
+            "right": 559.2870483398438
+        },
+        {
+            "name": "Homeward Block 65",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 559.2870483398438,
+            "right": 566.8816528320313
+        },
+        {
+            "name": "Homeward Block 66",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 566.8816528320313,
+            "right": 574.4762573242188
+        },
+        {
+            "name": "Homeward Block 67",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 574.4762573242188,
+            "right": 583.427001953125
+        },
+        {
+            "name": "Homeward Block 68",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 583.427001953125,
+            "right": 591.0216064453125
+        },
+        {
+            "name": "Homeward Block 69",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 591.0216064453125,
+            "right": 599.9723510742188
+        },
+        {
+            "name": "Homeward Block 70",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 599.9723510742188,
+            "right": 608.923095703125
+        },
+        {
+            "name": "Homeward Block 71",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 608.923095703125,
+            "right": 616.5177001953125
+        },
+        {
+            "name": "Homeward Block 72",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 616.5177001953125,
+            "right": 625.4684448242188
+        },
+        {
+            "name": "Homeward Block 73",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 625.4684448242188,
+            "right": 633.0630493164063
+        },
+        {
+            "name": "Homeward Block 74",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 633.0630493164063,
+            "right": 640.6576538085938
+        },
+        {
+            "name": "Homeward Block 75",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 640.6576538085938,
+            "right": 649.6083984375
+        },
+        {
+            "name": "Homeward Block 76",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 649.6083984375,
+            "right": 657.2030029296875
+        },
+        {
+            "name": "Homeward Block 77",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 657.2030029296875,
+            "right": 666.1537475585938
+        },
+        {
+            "name": "Homeward Block 78",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 666.1537475585938,
+            "right": 675.1044921875
+        },
+        {
+            "name": "Homeward Block 79",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 675.1044921875,
+            "right": 682.6990966796875
+        },
+        {
+            "name": "Homeward Block 80",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 682.6990966796875,
+            "right": 691.6498413085938
+        },
+        {
+            "name": "Homeward Block 81",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 691.6498413085938,
+            "right": 699.2444458007813
+        },
+        {
+            "name": "Homeward Block 82",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 699.2444458007813,
+            "right": 706.8390502929688
+        },
+        {
+            "name": "Homeward Block 83",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 706.8390502929688,
+            "right": 715.789794921875
+        },
+        {
+            "name": "Homeward Block 84",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 715.789794921875,
+            "right": 723.3843994140625
+        },
+        {
+            "name": "Homeward Block 85",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 723.3843994140625,
+            "right": 732.3351440429688
+        },
+        {
+            "name": "Homeward Block 86",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 732.3351440429688,
+            "right": 741.285888671875
+        },
+        {
+            "name": "Homeward Block 87",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 741.285888671875,
+            "right": 748.8804931640625
+        },
+        {
+            "name": "Homeward Block 88",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 748.8804931640625,
+            "right": 757.8312377929688
+        },
+        {
+            "name": "Homeward Block 89",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 757.8312377929688,
+            "right": 765.4258422851563
+        },
+        {
+            "name": "Homeward Block 90",
+            "sourceLeft": 1230.0,
+            "sourceRight": 1510.0,
+            "left": 765.4258422851563,
+            "right": 773.0204467773438
+        },
+        {
+            "name": "Homeward Block 91",
+            "sourceLeft": 900.0,
+            "sourceRight": 1230.0,
+            "left": 773.0204467773438,
+            "right": 781.97119140625
+        },
+        {
+            "name": "Cat Home End",
+            "sourceLeft": 1510.0,
+            "sourceRight": 2172.0,
+            "left": 781.97119140625,
+            "right": 799.9269409179688
+        },
+        {
+            "name": "Right Garden Padding 0",
+            "sourceLeft": 1444.0,
+            "sourceRight": 1510.0,
+            "left": 799.9269409179688,
+            "right": 801.7171020507813
+        },
+        {
+            "name": "Right Garden Padding 1",
+            "sourceLeft": 1444.0,
+            "sourceRight": 1510.0,
+            "left": 801.7171020507813,
+            "right": 803.5072631835938
+        },
+        {
+            "name": "Right Garden Padding 2",
+            "sourceLeft": 1444.0,
+            "sourceRight": 1510.0,
+            "left": 803.5072631835938,
+            "right": 805.2974243164063
+        }
+    ]
+}

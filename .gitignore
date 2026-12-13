@@ -1,0 +1,69 @@
+# Unity generated data (at any project depth)
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Uu]ser[Ss]ettings/
+**/MemoryCaptures/
+**/Recordings/
+**/Artifacts/
+**/.vs/
+**/.idea/
+**/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unitypackage
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+__pycache__/
+Validation/*.log
+/CatAdventure_Validation/
+# Keep Assets, Packages, ProjectSettings and all Unity .meta files versioned.
+
+# Local authoring history, logs and isolated validation evidence.
+/Validation/
+/Tools/
+/CatAdventure_Validation*/
+# Regenerable headless-test and coverage output directories.
+/TestResults/
+/CodeCoverage/
+/CatAdventure/TestResults/
+/CatAdventure/CodeCoverage/
+/CatAdventure/.utp/
+/CatAdventure/BuildCache/
+**/TestResults*.xml
+**/TestRunner*.xml
+.env
+.env.*
+*.local
+*.key
+*.pem
+
+# Preserve the portable Unity project, including every .meta file.
+!/CatAdventure/Assets/
+!/CatAdventure/Assets/**
+!/CatAdventure/Packages/
+!/CatAdventure/Packages/**
+!/CatAdventure/ProjectSettings/
+!/CatAdventure/ProjectSettings/**
+
+# The complete standalone release is deliberately versioned.
+!/00-Build-Windows/
+!/00-Build-Windows/**
+
+# Compiler symbol dumps are not runtime dependencies.
+/00-Build-Windows/*_BurstDebugInformation_DoNotShip/
+/00-Build-Windows/*_BackUpThisFolder_ButDontShipItWithYourGame/
