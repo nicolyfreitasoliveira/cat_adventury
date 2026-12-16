@@ -20,6 +20,7 @@ namespace CatAdventure.UI
         private Button start, resume, restart, menu;
         private Font font;
         private SessionState? lastState;
+        private PauseMenuView pauseView;
 
         private void Start()
         {
@@ -54,11 +55,12 @@ namespace CatAdventure.UI
             restart = Button(panel.transform, "Reiniciar fase", 30, flow.RestartLevel);
             menu = Button(panel.transform, "Menu inicial", -30, flow.ReturnToMenu);
             volumes = Label(panel.transform, "", new Vector2(0, -95), new Vector2(600, 40), 20);
-            Button(panel.transform, "Musica -", -150, () => Volume(true, -0.1f), -150, 135);
-            Button(panel.transform, "Musica +", -150, () => Volume(true, 0.1f), 150, 135);
-            Button(panel.transform, "Efeitos -", -210, () => Volume(false, -0.1f), -150, 135);
-            Button(panel.transform, "Efeitos +", -210, () => Volume(false, 0.1f), 150, 135);
+            var musicDown = Button(panel.transform, "Musica -", -150, () => Volume(true, -0.1f), -150, 135);
+            var musicUp = Button(panel.transform, "Musica +", -150, () => Volume(true, 0.1f), 150, 135);
+            var effectsDown = Button(panel.transform, "Efeitos -", -210, () => Volume(false, -0.1f), -150, 135);
+            var effectsUp = Button(panel.transform, "Efeitos +", -210, () => Volume(false, 0.1f), 150, 135);
             hud.transform.SetAsLastSibling();
+            pauseView = new PauseMenuView(transform, resume, restart, menu, musicDown, musicUp, effectsDown, effectsUp);
             if (EventSystem.current == null)
             {
                 var events = new GameObject("Sandbox EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
@@ -77,7 +79,8 @@ namespace CatAdventure.UI
         private void Refresh()
         {
             var state = session.State;
-            panel.SetActive(state != SessionState.Playing);
+            pauseView.SetVisible(state == SessionState.Paused);
+            panel.SetActive(state != SessionState.Playing && state != SessionState.Paused);
             title.text = state switch
             {
                 SessionState.Menu => flow.LevelTitle,
@@ -91,7 +94,8 @@ namespace CatAdventure.UI
             restart.gameObject.SetActive(state == SessionState.Paused);
             menu.gameObject.SetActive(state != SessionState.Menu);
             volumes.text = $"Musica: {audioService.MusicVolume:P0}    Efeitos: {audioService.EffectsVolume:P0}";
-            if (state != lastState && panel.activeSelf && EventSystem.current != null)
+            pauseView.SetVolumes(audioService.MusicVolume, audioService.EffectsVolume);
+            if (state != lastState && (panel.activeSelf || state == SessionState.Paused) && EventSystem.current != null)
                 EventSystem.current.SetSelectedGameObject((state == SessionState.Paused ? resume : start).gameObject);
             lastState = state;
         }

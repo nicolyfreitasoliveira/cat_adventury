@@ -32,6 +32,7 @@ namespace CatAdventure.Levels
         public PlayerEnergy Energy => player.GetComponent<PlayerEnergy>();
         public bool IsLoading { get; private set; }
         private InputAction pause;
+        private Vector2? pausedVelocity;
 
         private void Awake()
         {
@@ -123,12 +124,29 @@ namespace CatAdventure.Levels
             if (resetLevel) session.ResetLevel();
             yield return SceneManager.LoadSceneAsync(path);
         }
+        private void FixedUpdate()
+        {
+            // A sprint off either edge can miss the finite fall trigger at y = -6.
+            if (definition != null && !IsLoading && session.State == SessionState.Playing &&
+                player.transform.position.y < -6.5f)
+                player.TakeDamage(player.transform.position, true);
+        }
+
         private void ApplyState()
         {
             bool playing = session.State == SessionState.Playing && !IsLoading;
             player.GetComponent<PlayerInputReader>().enabled = playing;
-            player.GetComponent<PlayerController2D>().enabled = playing;
-            player.GetComponent<Rigidbody2D>().simulated = playing;
+            // Disabling the motor clears velocity and jump state. Pause freezes physics instead.
+            player.GetComponent<PlayerController2D>().enabled = playing ||
+                (!IsLoading && session.State == SessionState.Paused);
+            var body = player.GetComponent<Rigidbody2D>();
+            if (session.State == SessionState.Paused && body.simulated && !IsLoading)
+                pausedVelocity = body.linearVelocity;
+            body.simulated = playing;
+            if (playing && pausedVelocity.HasValue)
+                body.linearVelocity = pausedVelocity.Value;
+            if (session.State != SessionState.Paused || IsLoading)
+                pausedVelocity = null;
         }
         private void OnDestroy()
         {

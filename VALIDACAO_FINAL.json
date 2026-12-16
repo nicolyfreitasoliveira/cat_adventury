@@ -1,46 +1,52 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "unity": "6000.5.8f1",
   "tests": {
-    "total": 107,
-    "passed": 107,
+    "total": 119,
+    "passed": 119,
     "failed": 0,
     "skipped": 0,
-    "seconds": 357.2668617
+    "inconclusive": 0,
+    "seconds": 384.9664945,
+    "existing": 114,
+    "new": 5,
+    "existing_updated": 2
   },
-  "camera": {
-    "orthographic_size": 6.5,
-    "level02_y": 4.92,
-    "level03_y": 6.22193,
-    "first_level_unchanged": true,
-    "horizontal_limits_and_smoothing_preserved": true
+  "campaign": {
+    "mode": "Play Mode",
+    "menu_to_victory": true,
+    "time_scale": 4,
+    "teleport": false,
+    "life_override": false,
+    "level_seconds": [
+      162.14,
+      152.88,
+      158.7
+    ],
+    "remaining_lives": 2,
+    "score": 1070
   },
-  "build": {
-    "path": "00-Build-Windows/CatAdventure.exe",
-    "platform": "Windows x64",
-    "development": false,
-    "backend": "Mono",
-    "compression": "LZ4HC",
-    "pipeline_errors": 0,
-    "pipeline_warnings": 0,
-    "build_seconds": 95.32240519999999,
-    "file_count": 176,
-    "total_bytes": 148022854,
-    "largest_file": "CatAdventure_Data/data.unity3d",
-    "largest_bytes": 52549727,
-    "sha256_manifest": "00-Build-Windows/SHA256SUMS.txt",
-    "hashed_payload_files": 175,
-    "all_payload_hashes_verified": true,
-    "headless_startup": {
-      "status": "passed",
-      "process_started": true,
-      "seconds_observed": 20,
-      "no_graphics": true,
-      "natural_exit": false,
-      "terminated_by_test_harness": true,
-      "startup_error_count": 0,
-      "manual_graphical_review_pending": true
-    }
+  "regression_checks": [
+    "left sprint in stages 2 and 3",
+    "both edges and airborne exit in all stages",
+    "pause and resume on ascent and descent",
+    "53 visible milks and no overlapping collectibles",
+    "Sandbox pause to MainMenu"
+  ],
+  "visual_check": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "temporary_tests_passed": 2,
+    "unity_render_texture": [
+      "MainMenu",
+      "HUD",
+      "Paused",
+      "GameOver",
+      "Victory"
+    ],
+    "end_screen_buttons": true
   },
   "references": {
     "serialized_assets_checked": 275,
@@ -48,37 +54,49 @@
     "missing_guids": 0,
     "missing_scene_scripts": 0
   },
-  "publication": {
-    "destination": "https://github.com/nicolyfreitasoliveira/cat_adventury",
-    "primary_distribution": "Code > Download ZIP",
-    "github_file_limit_bytes": 104857600,
-    "files_over_limit": [],
-    "files_over_warning_50_mib": [
-      "00-Build-Windows/CatAdventure_Data/data.unity3d"
-    ],
-    "credential_signature_findings": [],
-    "personal_absolute_user_path_findings": [],
-    "local_history_and_caches_excluded": true,
-    "public_file_count_excluding_report_updates": 1220,
-    "public_bytes_excluding_report_updates": 215418758
+  "build": {
+    "path": "00-Build-Windows/CatAdventure.exe",
+    "platform": "StandaloneWindows64",
+    "backend": "Mono",
+    "development": false,
+    "compression": "LZ4HC",
+    "pipeline_errors": 0,
+    "pipeline_warnings": 0,
+    "build_seconds": 76.9116003,
+    "file_count": 176,
+    "total_bytes": 148538927,
+    "largest_file": "CatAdventure_Data/data.unity3d",
+    "largest_bytes": 53058632,
+    "sha256_manifest": "00-Build-Windows/SHA256SUMS.txt",
+    "hashed_payload_files": 175,
+    "all_payload_hashes_verified": true,
+    "managed_assemblies_present": 114,
+    "codeview_directory_removed": true
   },
-  "repository": {
-    "local_branch": "main",
-    "local_branches_from_loose_refs": [
-      "main"
+  "archive": {
+    "path": "CatAdventure-Windows.zip",
+    "bytes": 84596631,
+    "sha256": "5ef4e11f787b10f3810bf6cded4c03c97b1564b84e5a793a3da891253454655f",
+    "crc_ok": true,
+    "extracted_and_compared": true,
+    "matches_final_folder": true,
+    "personal_path_scan": "No local Windows user directory found in distributed files (ASCII/UTF-16LE)."
+  },
+  "windows_player": {
+    "source": "extracted ZIP",
+    "graphics": "Direct3D 12",
+    "resolution": [
+      1920,
+      1080
     ],
-    "tracked_index_entries": 1,
-    "tracked_modified_vs_index": [
-      "README.md"
-    ],
-    "tracked_missing": [],
-    "public_files_not_in_index_count": 1219,
-    "git_commands_executed": false,
-    "index_or_refs_modified": false,
-    "remote_state_refreshed": false,
-    "commit_and_push_wait_for_authorization": true
+    "main_menu": true,
+    "adventure_button": true,
+    "park_hud": true,
+    "full_campaign_in_exe": false,
+    "keyboard": "Esc and Space sent by automation had no visible effect. Physical input pending confirmation.",
+    "log_note": "D3D12 info queue query failed (0x80004002). Rendering continued."
   },
   "manual_pending": [
-    "Conferir executável Windows e câmera final nas fases 2 e 3."
+    "Conferir comandos no teclado físico e aprovar a experiência na máquina de destino."
   ]
 }

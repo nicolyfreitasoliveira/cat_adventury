@@ -67,3 +67,8 @@ Validation/*.log
 # Compiler symbol dumps are not runtime dependencies.
 /00-Build-Windows/*_BurstDebugInformation_DoNotShip/
 /00-Build-Windows/*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Local distribution only. GitHub ships the unpacked build.
+/*.zip
+/*.bak
+/*.tmp

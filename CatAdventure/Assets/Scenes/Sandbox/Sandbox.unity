@@ -403,7 +403,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: CatAdventure.Runtime::CatAdventure.Levels.LevelFlowController
   levelScenes:
   - Assets/Scenes/Sandbox/Sandbox.unity
-  menuScene: Assets/Scenes/Sandbox/Sandbox.unity
+  menuScene: Assets/Scenes/MainMenu.unity
   player: {fileID: 4277495879828034662}
   initialSpawn: {fileID: 1431473251}
   followCamera: {fileID: 711494468}

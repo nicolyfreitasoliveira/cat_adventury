@@ -1,0 +1,2 @@
+# Preserve the exact SHA-256 of all Windows build files on every platform.
+/00-Build-Windows/** -text

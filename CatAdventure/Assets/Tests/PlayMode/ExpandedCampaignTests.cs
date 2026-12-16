@@ -136,9 +136,114 @@ namespace CatAdventure.Tests
         }
 
         [UnityTest]
+        public IEnumerator SprintLeftReturnsToSpawnInsteadOfFallingForever()
+        {
+            for (int phase = 1; phase <= 2; phase++)
+            {
+                yield return Load(phase);
+                var body = Object.FindAnyObjectByType<PlayerController2D>().GetComponent<Rigidbody2D>();
+                InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A, Key.LeftShift));
+                float deadline = Time.realtimeSinceStartup + 5;
+                while (session.Lives == 3 && Time.realtimeSinceStartup < deadline) yield return null;
+                InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+                Assert.That(session.Lives, Is.EqualTo(2));
+                Assert.That(body.position.x, Is.EqualTo(0).Within(1));
+                Assert.That(body.position.y, Is.GreaterThan(0));
+            }
+        }
+
+        [UnityTest]
+        public IEnumerator BothEdgesRecoverAndExitsCoverAirbornePlayer()
+        {
+            for (int phase = 0; phase < 3; phase++)
+            {
+                yield return Load(phase);
+                var player = Object.FindAnyObjectByType<PlayerController2D>();
+                var exit = Object.FindAnyObjectByType<LevelExit2D>();
+                var life = player.GetComponent<PlayerLifeController>();
+                foreach (float x in new[] { -40f, exit.transform.position.x + 40 })
+                {
+                    player.Teleport(new Vector2(x, -9));
+                    yield return new WaitForSeconds(.08f);
+                    Assert.That(player.transform.position.x, Is.EqualTo(life.RespawnPoint.x).Within(.2f));
+                    Assert.That(player.transform.position.y, Is.GreaterThan(0));
+                }
+                player.Teleport((Vector2)exit.transform.position + Vector2.up * 4);
+                Physics2D.SyncTransforms();
+                float deadline = Time.realtimeSinceStartup + 5;
+                while (SceneManager.GetActiveScene().name == Scenes[phase] && session.State != SessionState.Victory)
+                {
+                    Assert.That(Time.realtimeSinceStartup, Is.LessThan(deadline));
+                    yield return null;
+                }
+                if (phase < 2) Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo(Scenes[phase + 1]));
+                else Assert.That(session.State, Is.EqualTo(SessionState.Victory));
+                yield return null;
+            }
+        }
+
+        [UnityTest]
+        public IEnumerator PauseKeepsJumpAndFallVelocity()
+        {
+            yield return Load(1);
+            var body = Object.FindAnyObjectByType<PlayerController2D>().GetComponent<Rigidbody2D>();
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.Space));
+            yield return new WaitForSeconds(.13f);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+            foreach (int sign in new[] { 1, -1 })
+            {
+                var velocity = body.linearVelocity;
+                Assert.That(sign * velocity.y, Is.GreaterThan(1), $"Direction {sign}, y={body.position.y}, vy={velocity.y}");
+                session.SetState(SessionState.Paused);
+                yield return null;
+                Object.FindAnyObjectByType<LevelFlowController>().Resume();
+                Assert.That(body.linearVelocity, Is.EqualTo(velocity));
+                if (sign == 1)
+                {
+                    float startHeight = body.position.y;
+                    yield return new WaitForFixedUpdate();
+                    Assert.That(body.linearVelocity.y, Is.GreaterThan(1), $"After resumed physics, y={body.position.y}, vy={body.linearVelocity.y}");
+                    float deadline = Time.realtimeSinceStartup + 2;
+                    while (body.linearVelocity.y > -2 && Time.realtimeSinceStartup < deadline)
+                        yield return new WaitForFixedUpdate();
+                    Assert.That(body.position.y, Is.GreaterThan(startHeight));
+                }
+            }
+        }
+
+        [UnityTest]
+        public IEnumerator CampaignMilkIsVisibleAndPickupsDoNotOverlap()
+        {
+            for (int phase = 0; phase < 3; phase++)
+            {
+                yield return Load(phase);
+                var sprites = Object.FindObjectsByType<Collectible2D>()
+                    .Select(item => item.GetComponent<SpriteRenderer>()).ToArray();
+                Assert.That(sprites.Count(s => s.sprite.name == "Milk"), Is.EqualTo(phase == 0 ? 15 : 19));
+                for (int i = 0; i < sprites.Length; i++)
+                {
+                    Assert.That(sprites[i].enabled && sprites[i].gameObject.activeInHierarchy, Is.True, sprites[i].name);
+                    for (int j = 0; j < i; j++)
+                        Assert.That(sprites[i].bounds.Intersects(sprites[j].bounds), Is.False,
+                            sprites[i].name + " overlaps " + sprites[j].name);
+                }
+            }
+        }
+
+        [UnityTest]
         public IEnumerator CompleteCampaignFromBranchToHomeWithoutResetOrTeleport()
         {
-            yield return Load(0);
+            yield return SceneManager.LoadSceneAsync("Assets/Scenes/MainMenu.unity");
+            yield return null;
+            session = Object.FindAnyObjectByType<GameSession>();
+            Object.FindObjectsByType<UnityEngine.UI.Button>().Single(b => b.name == "Iniciar aventura").onClick.Invoke();
+            float deadline = Time.realtimeSinceStartup + 15;
+            while (SceneManager.GetActiveScene().name != Scenes[0])
+            {
+                Assert.That(Time.realtimeSinceStartup, Is.LessThan(deadline));
+                yield return null;
+            }
+            yield return new WaitForSeconds(.2f);
             for(int phase=0;phase<3;phase++) yield return Walk(phase,true);
             Assert.That(session.State,Is.EqualTo(SessionState.Victory));
             Assert.That(Object.FindObjectsByType<UnityEngine.UI.Text>().Any(t=>t.text.Contains("Lar, doce lar!")),Is.True);

@@ -204,11 +204,18 @@ namespace CatAdventure.Tests
             Assert.That(session.Score, Is.EqualTo(200));
             flow.CompleteLevel();
             Assert.That(session.Score, Is.EqualTo(200), "Repeated exit must not bank twice.");
-            var previous = flow;
             Object.FindObjectsByType<Button>().Single(b => b.name == "Menu inicial").onClick.Invoke();
-            yield return Reloaded(previous);
+            float deadline = Time.realtimeSinceStartup + 10;
+            while (SceneManager.GetActiveScene().name != "MainMenu")
+            {
+                Assert.That(Time.realtimeSinceStartup, Is.LessThan(deadline));
+                yield return null;
+            }
+            yield return null;
             Assert.That(session.State, Is.EqualTo(SessionState.Menu));
-            yield return StartGame();
+            Object.FindObjectsByType<Button>().Single(b => b.name == "Iniciar aventura").onClick.Invoke();
+            yield return Reloaded(flow);
+            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("Level01_Neighborhood"));
             Assert.That(session.Score, Is.Zero);
         }
 

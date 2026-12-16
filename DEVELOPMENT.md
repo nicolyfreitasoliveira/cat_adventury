@@ -1,5 +1,133 @@
 # Desenvolvimento — Cat Adventure
 
+## Versão Windows para avaliação de Nicoly — 15/12/2026
+
+Esta seção e `VALIDACAO_FINAL.json` registram o pacote atual. As seções
+datadas de 13/12 abaixo são históricas e descrevem uma build anterior.
+
+### Correções verificadas
+
+- A campanha usa o respawn normal com dano se o jogador cair abaixo de
+  Y −6,5 fora da zona de queda. Nas três saídas, o gatilho mantém a base,
+  a largura e a posição horizontal e cobre mais 10 unidades acima do piso.
+- O SpriteRenderer da tigela voltou a ficar ativo nas 53 instâncias.
+  Posições, escalas e cura foram mantidas. Dois peixes da fase 3 passaram
+  para X 316,5 e 501,25, mantendo altura e escala, para separar as coletas.
+- A pausa congela a simulação sem desligar o motor. A velocidade é guardada
+  e restaurada ao continuar. A Sandbox volta a MainMenu tanto pela pausa
+  quanto pelas telas finais.
+- Foram preservados os menus recentes, os cenários, a câmera, as dimensões,
+  o balanceamento e os pacotes. Não há trilha musical. A Unity 6000.5.8f1
+  resolveu URP 17.5.0 integrado, embora o manifesto solicite 17.6.0.
+
+### Validação e reprodução
+
+Abra a pasta CatAdventure na versão indicada da Unity e execute Play Mode
+no Test Runner. A suíte mantém os 114 casos anteriores e acrescenta cinco.
+Dois casos antigos passaram a exigir a navegação real pelas cenas do menu
+e da Sandbox. A campanha contínua usa o botão de início e teclado virtual,
+sem teletransporte ou reposição de vidas, com simulação acelerada em 4×.
+Os testes isolados podem posicionar o jogador em bordas e gatilhos.
+
+| Fase | Segundos de jogo | Vidas | Pontos acumulados |
+|---|---:|---:|---:|
+| Parque | 162,14 | 3 | 420 |
+| Rua Residencial | 152,88 | 3 | 550 |
+| Caminho de Casa | 158,70 | 2 | 1.070 |
+
+Em uma segunda cópia temporária, duas verificações complementares
+exercitaram os botões finais e renderizaram a interface em 1920×1080.
+Para a captura em textura, a Unity desenhou os Canvas pela câmera acima
+do cenário, com as escalas de referência de Full HD. Os estados finais
+foram acionados separadamente para inspeção. O jogo distribuído mantém
+os Canvas originais em modo Overlay. Esses testes temporários não fazem
+parte dos 119 casos e não foram incorporados à build.
+
+### Resultado e distribuição
+
+119/119 aprovados em 384,97 s. Nenhuma falha, teste ignorado ou inconclusivo.
+Os testes de menu ainda usam uma sobrecarga obsoleta (dois avisos CS0618).
+A verificação de referências cobriu 275 arquivos e as cinco cenas. A build
+StandaloneWindows64 de produção com Mono e LZ4HC terminou em 76,91 s,
+sem erros ou avisos do BuildPipeline.
+
+O empacotamento excluiu símbolos de depuração e preservou apenas o nome
+do PDB no registro CodeView da DLL CatAdventure.Runtime. A mudança ficou
+restrita à cadeia de texto desse registro, fora do código executável.
+O pacote contém 175 arquivos verificados pelo manifesto SHA-256 mais o
+próprio manifesto. O ZIP foi testado por CRC, extraído e comparado byte
+a byte com os 176 arquivos da pasta final.
+
+No Windows, o executável extraído exibiu o menu novo em Full HD e abriu
+o Parque com HUD pelo botão de aventura. O log registrou falha na consulta
+da fila de informações do Direct3D 12, sem interromper a renderização.
+Esc e Espaço enviados pela automação não produziram efeito visível no
+executável. Confirmar esses comandos com teclado físico antes da entrega.
+A campanha completa foi validada em Play Mode. A aprovação da experiência
+na máquina de destino continua com Nicoly.
+
+## Histórico de 13/12/2026
+
+## Revisão visual dos menus — 13/12/2026
+
+Alteração posterior à build Windows já entregue, solicitada pela Nicoly.
+**00-Build-Windows permanece intacta e ainda contém os menus anteriores.
+Uma nova build aguarda a conferência visual solicitada.** VALIDACAO_FINAL.json
+continua sendo o registro daquela build.
+
+Menu inicial: céu azul, nuvens independentes, título CAT ADVENTURE e pegadas
+extraídos da referência, botões laranjas com bordas e profundidade. Mantida
+a disposição: aventura e Sandbox centralizados; música/efeitos em duas
+colunas. Removido o rodapé de protótipo. Subtítulo, rótulos e porcentagens
+são Text reais, com “Música” e “mecânicas” corrigidos e volumes dinâmicos.
+
+Pausa: painel creme com bordas laranjas, título Pausa, pegadas e os sete
+botões existentes. Reutilizadas as mesmas instâncias Button e seus eventos.
+Ao sair da pausa, pais, posições, tamanhos, cores, fontes e estilos são
+restaurados, preservando vitória e Game Over, inclusive suas mensagens.
+O cenário atrás do painel é a cena real, sem imagem estática de gameplay.
+O HUD continua visível e dinâmico; HUDPresenter não foi alterado.
+
+Novos Canvas dos menus com referência 1920×1080 e ajuste uniforme do layout
+para diferentes proporções. O painel foi acomodado abaixo dos cartões do
+HUD. HUD e telas finais conservam o Canvas legado e sua apresentação.
+
+Originais em Assets/Art/Reference/MenuMainReference.png e
+MenuPauseReference.png. Dez sprites separados em Assets/Resources/MenuArt:
+céu, título, pegadas, três nuvens, banco de nuvens, botão sem texto e painel.
+Botões e painel usam 9-slice, Point, sem compressão ou mipmaps. Nenhuma
+imagem completa foi utilizada como interface. Textos dos botões, título
+da pausa e porcentagens são componentes Unity UI, não pixels incorporados.
+
+Apresentação em MainMenuUI, SessionUI, MenuTheme, MenuViewport e PauseMenuView.
+MenuArtImporter configura somente os sprites novos. Preservados áudios,
+cenas, sprites do jogo, câmera, colisores, movimento e demais mecânicas.
+
+**Resultado: 114/114 testes aprovados, zero falhas e zero ignorados, em
+360,89 segundos**, Unity 6000.5.8f1 em batchmode/nographics na cópia isolada.
+A suíte completa conserva os 107
+testes anteriores e acrescenta sete verificações de botões/eventos, volumes,
+pausa/retomada nas três fases, reinício, retorno ao menu, HUD, restauração
+das telas finais, sprites e proporções 1920×1080, 1280×720, 1280×1024 e
+2560×1080. A campanha contínua chegou à vitória com três vidas, sem
+teletransporte ou reposição artificial de vidas nesse percurso. Após ajustar
+a ancoragem das nuvens no rodapé para outras proporções, os sete testes
+específicos foram repetidos: 7/7 aprovados em 3,91 segundos.
+
+A publicação confirmou 1033 arquivos anteriores protegidos idênticos e
+todos os 176 arquivos da build com os mesmos hashes. Cenas, câmera,
+gameplay, HUDPresenter, áudios e arte anterior não foram alterados. A cópia
+isolada e os relatórios individuais desta execução são removidos ao final;
+o código dos testes permanece em Assets/Tests/PlayMode.
+
+Na validação foram corrigidos uma chamada de teste descontinuada na Unity
+6.5 e acentos afetados pela edição; leitura/escrita usam UTF-8 explicitamente.
+Os testes conferem os textos e a mensagem original de vitória.
+
+Pendência manual: conferir estilo, fontes, enquadramento e navegação dos
+menus no Editor. Não foi gerada build nem executada operação Git; não houve
+computer-use, controle de mouse/teclado ou interação visual com sua Unity.
+
 ## Estado final da entrega
 
 Versão final preparada em 13/12/2026 para Windows x64. A responsável
@@ -102,8 +230,8 @@ impulso de pulo 12 e gravidade do Rigidbody2D 3. O pisão concede 200 pontos
 e impulso de retorno 8. Os valores são registrados para reprodução, sem
 rebalanceamento nesta entrega. Há efeitos de salto, coleta/pisão, dano e
 morte; nenhuma música de fundo está atribuída atualmente. Controles de
-volume e todos os menus existentes foram mantidos. O rodapé técnico legado
-do menu permanece por estar fora do ajuste final autorizado.
+volume foram mantidos. O rodapé técnico legado foi removido na revisão
+visual posterior do menu inicial, registrada no início deste documento.
 
 ## Validação final
 

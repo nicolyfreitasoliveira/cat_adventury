@@ -12,7 +12,7 @@ namespace CatAdventure.UI
     {
         public const string ScenePath = "Assets/Scenes/MainMenu.unity";
         private GameSession session;
-        private Font font;
+        private Text volumes;
 
         private void Start()
         {
@@ -20,27 +20,33 @@ namespace CatAdventure.UI
             if (session == null) session = new GameObject("Game Session").AddComponent<GameSession>();
             session.SetState(SessionState.Menu);
             if (!session.HasAudioSettings) session.SetAudioVolumes(.3f, .6f);
-            font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-            var canvas = new GameObject("Main Menu Canvas", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
-            canvas.transform.SetParent(transform, false);
-            canvas.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
-            var scaler = canvas.GetComponent<CanvasScaler>();
-            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-            scaler.referenceResolution = new Vector2(1280, 720);
-            var background = new GameObject("Background", typeof(Image));
-            background.transform.SetParent(canvas.transform, false);
-            var rect = background.GetComponent<RectTransform>();
-            rect.anchorMin = Vector2.zero; rect.anchorMax = Vector2.one; rect.sizeDelta = Vector2.zero;
-            background.GetComponent<Image>().color = new Color(.08f, .12f, .16f);
-            Label(canvas.transform, "CAT ADVENTURE", 235, 48);
-            Label(canvas.transform, "Um gatinho laranja procurando o caminho de casa", 175, 24);
-            var first = Button(canvas.transform, "Iniciar aventura", 80, () => Begin("Assets/Scenes/Campaign/Level01_Neighborhood.unity"));
-            Button(canvas.transform, "Sandbox de mecanicas", 15, () => Begin("Assets/Scenes/Sandbox/Sandbox.unity"));
-            Button(canvas.transform, "Musica -", -65, () => SetVolume(true, -.1f), -160);
-            Button(canvas.transform, "Musica +", -65, () => SetVolume(true, .1f), 160);
-            Button(canvas.transform, "Efeitos -", -125, () => SetVolume(false, -.1f), -160);
-            Button(canvas.transform, "Efeitos +", -125, () => SetVolume(false, .1f), 160);
-            Label(canvas.transform, "Prototipo tecnico | arte e fases provisorias", -250, 20);
+            var layout=MenuTheme.Canvas(transform,"Main Menu Canvas",out var canvas);
+            var background=new GameObject("Blue sky",typeof(RectTransform),typeof(Image));
+            background.transform.SetParent(canvas.transform,false);background.transform.SetAsFirstSibling();
+            var rect=background.GetComponent<RectTransform>();rect.anchorMin=Vector2.zero;rect.anchorMax=Vector2.one;
+            rect.offsetMin=rect.offsetMax=Vector2.zero;
+            background.GetComponent<Image>().sprite=MenuTheme.Sprite("Sky");background.GetComponent<Image>().raycastTarget=false;
+            var bank=MenuTheme.Image(canvas.transform,"Bottom clouds","CloudBank",Vector2.zero,new Vector2(1920,108));
+            bank.transform.SetSiblingIndex(1);
+            bank.rectTransform.anchorMin=Vector2.zero;bank.rectTransform.anchorMax=new Vector2(1,0);
+            bank.rectTransform.pivot=new Vector2(.5f,0);bank.rectTransform.sizeDelta=new Vector2(0,108);bank.rectTransform.anchoredPosition=Vector2.zero;
+            var bankAspect=bank.gameObject.AddComponent<AspectRatioFitter>();bankAspect.aspectMode=AspectRatioFitter.AspectMode.WidthControlsHeight;bankAspect.aspectRatio=1600f/90f;
+            MenuTheme.Image(layout,"Left cloud","CloudLarge",new Vector2(-790,240),new Vector2(380,170));
+            MenuTheme.Image(layout,"Middle cloud","CloudSmall",new Vector2(-500,40),new Vector2(280,132));
+            MenuTheme.Image(layout,"Right cloud","CloudLarge",new Vector2(615,100),new Vector2(380,170));
+            MenuTheme.Image(layout,"High cloud","CloudHigh",new Vector2(790,405),new Vector2(312,150));
+            MenuTheme.Image(layout,"CAT ADVENTURE title","Title",new Vector2(0,400),new Vector2(960,166));
+            foreach(float side in new[]{-1f,1f})
+                MenuTheme.Image(layout,"Title gold paw","GoldPaw",new Vector2(side*535,400),new Vector2(104,108));
+            MenuTheme.Label(layout,"Subtitle","Um gatinho laranja procurando o caminho de casa",new Vector2(0,288),new Vector2(1500,70),40);
+            var first=Button(layout,"Iniciar aventura",new Vector2(0,144),new Vector2(528,104),()=>Begin("Assets/Scenes/Campaign/Level01_Neighborhood.unity"));
+            Button(layout,"Sandbox de mecanicas",new Vector2(0,18),new Vector2(528,104),()=>Begin("Assets/Scenes/Sandbox/Sandbox.unity"));
+            Button(layout,"Musica -",new Vector2(-264,-120),new Vector2(480,100),()=>SetVolume(true,-.1f));
+            Button(layout,"Musica +",new Vector2(264,-120),new Vector2(480,100),()=>SetVolume(true,.1f));
+            Button(layout,"Efeitos -",new Vector2(-264,-240),new Vector2(480,100),()=>SetVolume(false,-.1f));
+            Button(layout,"Efeitos +",new Vector2(264,-240),new Vector2(480,100),()=>SetVolume(false,.1f));
+            volumes=MenuTheme.Label(layout,"Main menu volume percentages","",new Vector2(0,-340),new Vector2(1200,55),30);
+            RefreshVolumes();
             new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule)).transform.SetParent(transform);
             EventSystem.current.SetSelectedGameObject(first.gameObject);
         }
@@ -53,24 +59,17 @@ namespace CatAdventure.UI
         {
             session.SetAudioVolumes(music ? session.MusicVolume + delta : session.MusicVolume,
                 music ? session.EffectsVolume : session.EffectsVolume + delta);
+            RefreshVolumes();
         }
-        private Text Label(Transform parent, string text, float y, int size)
+        private void RefreshVolumes()=>volumes.text=$"Música: {session.MusicVolume:P0}    Efeitos: {session.EffectsVolume:P0}";
+        private Button Button(Transform parent,string name,Vector2 position,Vector2 size,UnityAction action)
         {
-            var item = new GameObject(text, typeof(RectTransform), typeof(Text));
-            item.transform.SetParent(parent, false);
-            var label = item.GetComponent<Text>(); label.font = font; label.text = text;
-            label.fontSize = size; label.alignment = TextAnchor.MiddleCenter; label.raycastTarget = false;
-            label.rectTransform.sizeDelta = new Vector2(1000, 60); label.rectTransform.anchoredPosition = new Vector2(0, y);
-            return label;
-        }
-        private Button Button(Transform parent, string text, float y, UnityAction action, float x = 0)
-        {
-            var item = new GameObject(text, typeof(RectTransform), typeof(Image), typeof(Button));
-            item.transform.SetParent(parent, false);
-            var rect = item.GetComponent<RectTransform>(); rect.sizeDelta = new Vector2(290, 48); rect.anchoredPosition = new Vector2(x, y);
-            item.GetComponent<Image>().color = new Color(.5f, .25f, .06f);
-            Label(item.transform, text, 0, 22).rectTransform.sizeDelta = rect.sizeDelta;
-            var button = item.GetComponent<Button>(); button.onClick.AddListener(action); return button;
+            // Keep stable object IDs used by existing tests/navigation; localize the displayed Text.
+            var obj=new GameObject(name,typeof(RectTransform),typeof(Image),typeof(Button));
+            MenuTheme.Place(obj,parent,position,size);
+            MenuTheme.Label(obj.transform,name+" label",MenuTheme.Portuguese(name),Vector2.zero,size,40,true);
+            var button=obj.GetComponent<Button>();button.onClick.AddListener(action);MenuTheme.Style(button,parent,position,size);
+            return button;
         }
     }
 }

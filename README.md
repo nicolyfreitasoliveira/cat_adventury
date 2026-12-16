@@ -1,16 +1,48 @@
 # Cat Adventure
 
-## Como jogar — Instruções para o professor
+Um jogo de plataforma 2D em pixel art para Windows x64. Ajude um gatinho
+laranja a sair do Parque, atravessar a Rua Residencial e encontrar o
+portão de casa. A campanha tem três fases.
 
-1. Clique no botão verde **Code** do GitHub.
-2. Selecione **Download ZIP**.
-3. Extraia **completamente** o arquivo baixado.
-4. Abra a pasta **00-Build-Windows** na raiz do repositório extraído.
-5. Execute **CatAdventure.exe**.
+## Baixar e jogar sem instalar a Unity
 
-**Não é necessário instalar a Unity. Todos os arquivos e subpastas de
-00-Build-Windows devem permanecer juntos.** Não copie apenas o executável
-e não execute o jogo de dentro do ZIP. No menu, escolha **Iniciar aventura**.
+1. Abra o [repositório oficial](https://github.com/nicolyfreitasoliveira/cat_adventury) e selecione **Code → Download ZIP** na branch **main**.
+2. No Windows, clique com o botão direito no ZIP e selecione **Extrair Tudo**.
+3. Na pasta extraída, abra **cat_adventury-main → 00-Build-Windows**.
+4. Execute **[CatAdventure.exe](00-Build-Windows/CatAdventure.exe)** e escolha **Iniciar aventura**.
+
+O executável fica em `00-Build-Windows/CatAdventure.exe`. Mantenha toda a
+pasta junta, incluindo as DLLs e as subpastas. Não execute de dentro do ZIP.
+Para sair, use **Alt+F4**.
+
+Quem recebeu **CatAdventure-Windows.zip** diretamente deve extrair o arquivo
+e abrir **00-Build-Windows**. Essa cópia contém apenas o jogo e é enviada
+separadamente. O download do GitHub já inclui o jogo, o projeto e a documentação.
+
+## Controles
+
+| Tecla | Ação |
+|---|---|
+| A/D ou setas esquerda/direita | Andar e mudar a direção |
+| Shift esquerdo | Correr enquanto houver energia disponível |
+| Espaço | Pular; cair sobre um inimigo permite derrotá-lo por pisão |
+| S | Descer pela plataforma unidirecional em que estiver apoiado |
+| W/S | Escalar dentro das áreas de escalada; S prioriza a descida de plataformas |
+| Esc | Pausar ou continuar |
+
+No chão sólido, S não permite atravessar o piso. Menus aceitam seleção dos
+botões e oferecem início, pausa, reinício, retorno ao menu e ajustes de volume.
+O controle de música permanece disponível, mas esta versão tem apenas efeitos
+sonoros. Na pausa, **Continuar** preserva o impulso do salto ou da queda.
+**Menu inicial** retorna à tela principal também a partir da Sandbox.
+
+## Resultado dos testes
+
+**119/119 testes Play Mode aprovados** em 15/12/2026. Nenhuma falha e
+nenhum teste ignorado. A campanha foi percorrida do menu até a vitória
+com teclado virtual, sem teletransporte ou reposição artificial de vidas.
+Consulte o [registro de validação](VALIDACAO_FINAL.json) para conferir os
+detalhes da execução e do pacote.
 
 ## História e objetivo
 
@@ -22,20 +54,6 @@ final, chegando à casa identificada pelo portão com uma pegada.
 O encerramento apresenta: **“Lar, doce lar! Você encontrou o caminho de
 volta para casa!”**. Não há interior da casa, fases adicionais, cutscenes
 ou diálogos complexos.
-
-## Controles
-
-| Tecla | Ação |
-|---|---|
-| A/D ou setas esquerda/direita | Andar e mudar a direção |
-| Shift | Correr enquanto houver energia disponível |
-| Espaço | Pular; cair sobre um inimigo permite derrotá-lo por pisão |
-| S | Descer pela plataforma unidirecional em que estiver apoiado |
-| W/S | Escalar dentro das áreas de escalada; S prioriza a descida de plataformas |
-| Esc | Pausar ou continuar |
-
-No chão sólido, S não permite atravessar o piso. Menus aceitam seleção dos
-botões e oferecem início, pausa, reinício, retorno ao menu e ajustes de volume.
 
 ## Mecânicas e coletáveis
 
@@ -96,7 +114,7 @@ intactas; o modo opcional de altura fixa fica desligado nela.
 ## Tecnologias
 
 Unity **6000.5.8f1**, C#, física 2D, Animator, URP 2D e Unity UI.
-Pacotes principais: Input System 1.20.0, Universal RP 17.6.0,
+Pacotes principais: Input System 1.20.0, Universal RP 17.5.0 (integrado ao Editor, manifesto solicita 17.6.0),
 2D Animation 15.1.0, 2D Sprite/Tilemap 1.0.0, UGUI 2.5.0 e
 Test Framework 1.7.0. As versões exatas e transitivas estão em
 `CatAdventure/Packages/manifest.json` e `packages-lock.json`.
@@ -124,7 +142,8 @@ cat_adventury/
 
 Library, Temp, Logs, UserSettings, cópias isoladas, Tools de autoria local e
 relatórios históricos de Validation ficam fora da publicação pelo .gitignore.
-A pasta 00-Build-Windows é explicitamente incluída, com todos os seus arquivos.
+A pasta 00-Build-Windows é incluída com todos os seus arquivos. O Git
+preserva os bytes da build para que os hashes coincidam após a extração.
 
 ## Abrir o projeto na Unity
 
@@ -142,16 +161,12 @@ salvas: não execute geradores legados sobre elas. Para gerar outra build,
 é necessário o suporte Windows da Unity e uma saída vazia; o gerador
 `FinalizationBuilder.BuildWindows` recusa sobrescrever um executável existente.
 
-## Validação e build
+## Integridade da build
 
-**107/107 testes aprovados**, zero falhas e zero ignorados, em 357.27 segundos.
-
-Build Windows x64 de produção, 176 arquivos, **141.17 MiB** (148022854 bytes). Maior arquivo: `CatAdventure_Data/data.unity3d`, 50.12 MiB.
-
-A campanha completa é exercitada com entrada virtual real, desde o galho
-até a vitória, sem teletransporte nem reposição artificial de vidas nesse
-percurso. A build inclui um inventário SHA-256 para conferir a integridade.
-A conferência do executável na máquina de destino é a última verificação manual.
+O arquivo [SHA256SUMS.txt](00-Build-Windows/SHA256SUMS.txt) lista os hashes
+dos arquivos de execução. O campo `archive.sha256` do registro de validação
+se aplica somente ao ZIP do jogo enviado separadamente. O ZIP gerado pelo
+GitHub inclui outros arquivos e tem outro hash.
 
 ## Créditos e documentação
 
