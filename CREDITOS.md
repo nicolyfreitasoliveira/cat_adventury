@@ -1,46 +1,29 @@
-# Créditos — Cat Adventure
+Créditos — Cat Adventure
 
-## Responsabilidade e identificação
+Responsabilidade e identificação
 
-Responsável pelo projeto: **Nicoly**, conforme identificação fornecida.
-Não foram fornecidos instituição, disciplina, professor, turma, matrícula,
-período letivo ou composição de equipe; esses dados não foram inventados.
+Responsável pelo projeto: Nicoly
 
-## Infraestrutura
+As informações sobre instituição, disciplina, professor, turma, matrícula, período letivo e possíveis integrantes da equipe não foram fornecidas e, por isso, não foram incluídas.
 
-**JacqGame**, projeto de referência da Jacq, foi consultado e teve componentes
-genéricos reutilizados/adaptados no escopo autorizado: movimento 2D,
-câmera, vida/dano/respawn, checkpoints, coletáveis/pontuação, patrulhas,
-fluxo de fases, menus, apresentação e áudio. Energia foi adaptada
-posteriormente como sistema genérico. A referência não foi modificada e
-não é necessária para abrir nem executar o Cat Adventure.
+Imagens e personagens
 
-## Imagens e personagens
+As imagens utilizadas no jogo — incluindo o gatinho, os cachorros, os pombos, o peixe, a tigela de leite, o sachê, a pessoa e os cenários das três fases — foram fornecidas pela responsável pelo projeto.
 
-Fichas visuais do gatinho, cachorros, pombos, peixe, tigela de leite e sachê,
-sprite da pessoa e panoramas das três fases foram fornecidos pela responsável.
-Originais preservados em Assets/Art/Reference. Extração, transparência,
-normalização de poses, importação e composição dos panoramas integram a
-preparação técnica do Cat Adventure.
+Os arquivos originais foram mantidos em `Assets/Art/Reference`. Os ajustes necessários para utilizá-los no jogo, como remoção de fundos, organização dos sprites, padronização das poses e montagem dos cenários, fizeram parte do desenvolvimento do Cat Adventure.
 
-Autoria original e licença específica dessas imagens não foram informadas.
-Não se atribui aqui licença livre, domínio público ou autoria a terceiros
-sem confirmação da responsável. Não foi inventada uma licença geral para
-os recursos. A responsável deve manter as atribuições/direitos aplicáveis
-ao publicar o material.
+A autoria original e as licenças específicas dessas imagens não foram informadas. Por esse motivo, não foi atribuída uma licença ou autoria sem confirmação. Antes de uma publicação, é importante verificar e manter os créditos e direitos correspondentes a cada recurso utilizado.
 
-## Áudio
+Áudio
 
-Efeitos de salto, dano, coleta/pisão e morte são os tons sintéticos existentes
-da preparação técnica, mantidos nesta versão. Não há trilha musical de
-terceiros atribuída nem música de fundo configurada nas fases atuais.
+Os efeitos sonoros de salto, dano, coleta, pisão e morte utilizam os tons sintéticos que já faziam parte da preparação técnica do projeto.
 
-## Ferramentas
+Nesta versão, não há músicas de terceiros atribuídas nem trilha sonora de fundo configurada nas fases.
 
-Unity 6000.5.8f1, C#, URP 2D, Input System, Unity UI, pacotes 2D e Unity
-Test Framework. Versões em Packages/manifest.json e packages-lock.json.
-Unity e seus pacotes mantêm seus termos/licenças próprios. A build preserva
-os avisos e arquivos de runtime gerados pelo processo de construção.
+Ferramentas utilizadas
 
-A implementação e a organização técnica foram assistidas pelo Codex a
-pedido da responsável. Esse registro não acrescenta integrantes acadêmicos.
+O desenvolvimento do Cat Adventure contou com o uso do Unity 6000.5.8f1, C#, URP 2D, Input System, Unity UI, pacotes 2D e Unity Test Framework.
+
+As versões dos pacotes utilizados podem ser consultadas nos arquivos `Packages/manifest.json` e `packages-lock.json`. O Unity e seus respectivos pacotes seguem seus próprios termos de uso e licenciamento.
+
+A implementação e a organização técnica do projeto tiveram o auxílio do Codex, utilizado a pedido da responsável. Esse apoio foi voltado ao desenvolvimento do jogo e não representa a inclusão de novos integrantes na equipe acadêmica.
