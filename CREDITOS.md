@@ -6,6 +6,8 @@ Responsável pelo projeto: Nicoly
 
 As informações sobre instituição, disciplina, professor, turma, matrícula, período letivo e possíveis integrantes da equipe não foram fornecidas e, por isso, não foram incluídas.
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Imagens e personagens
 
 As imagens utilizadas no jogo — incluindo o gatinho, os cachorros, os pombos, o peixe, a tigela de leite, o sachê, a pessoa e os cenários das três fases — foram fornecidas pela responsável pelo projeto.
@@ -14,11 +16,15 @@ Os arquivos originais foram mantidos em `Assets/Art/Reference`. Os ajustes neces
 
 A autoria original e as licenças específicas dessas imagens não foram informadas. Por esse motivo, não foi atribuída uma licença ou autoria sem confirmação. Antes de uma publicação, é importante verificar e manter os créditos e direitos correspondentes a cada recurso utilizado.
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Áudio
 
 Os efeitos sonoros de salto, dano, coleta, pisão e morte utilizam os tons sintéticos que já faziam parte da preparação técnica do projeto.
 
 Nesta versão, não há músicas de terceiros atribuídas nem trilha sonora de fundo configurada nas fases.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Ferramentas utilizadas
 
